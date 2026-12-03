@@ -10,11 +10,10 @@ recipes, gear, and a daily scrub of community recipes. Installable web app (Add 
 
 Data is stored on the device (localStorage) for now. Hosting and sync are next.
 
-## Daily recipe scrub
-`scripts/scrub.mjs` reads the feeds in `scripts/sources.json` (Reddit RSS needs no credentials), keeps posts that
-look like recipes, has Claude extract structured recipes, and merges them into `public/scrubbed-recipes.json`,
-which the Recipes tab shows as "Scrubbed". Run `ANTHROPIC_API_KEY=... npm run scrub`.
-`.github/workflows/daily-scrub.yml` runs it daily; add the `ANTHROPIC_API_KEY` repository secret to enable it.
+## Daily recipe pull
+A scheduled Claude task (set up in the Claude app, runs on your existing plan, no API key) searches the web once a day
+for well-regarded V60, Switch, AeroPress and espresso recipes and appends them to `public/scrubbed-recipes.json`.
+The app shows them in the Recipes tab as "Scrubbed" and uses them for bean matching. Every entry keeps its source URL.
 
 ## Grinders
 Espresso uses the Timemore Sculptor 064S (dial). Pour-over methods use the Comandante C40 Nitro Blade (clicks).
