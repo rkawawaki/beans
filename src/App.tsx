@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Bean, GRINDERS, METHODS, MethodId, RECIPES, Recipe, START_CLICKS } from './data'
+import { Bean, GRINDERS, METHODS, MethodId, RECIPES, Recipe, START_CLICKS, matchScore, restLabel } from './data'
 import { update, useStore } from './store'
 import { sb, signIn, signOut, syncEnabled } from './sync'
 
@@ -25,7 +25,7 @@ export default function App() {
     <>
       <div id="app">
         {tab === 'brew' && <Brew recipeId={pending} clearRecipe={() => setPending(null)} />}
-        {tab === 'beans' && <Beans adding={adding} setAdding={setAdding} go={go} />}
+        {tab === 'beans' && <Beans adding={adding} setAdding={setAdding} go={go} useRecipe={id => { setPending(id); update(x => { x.ui.method = RECIPES.find(r => r.id === id)!.method }); go('brew') }} />}
         {tab === 'recipes' && <Recipes use={id => { setPending(id); update(x => { x.ui.method = RECIPES.find(r => r.id === id)!.method }); go('brew') }} />}
         {tab === 'gear' && <Gear />}
       </div>
@@ -145,7 +145,7 @@ function Brew({ recipeId, clearRecipe }: { recipeId: string | null; clearRecipe:
   </>
 }
 
-function Beans({ adding, setAdding, go }: { adding: boolean; setAdding: (b: boolean) => void; go: (t: Tab) => void }) {
+function Beans({ adding, setAdding, go, useRecipe }: { adding: boolean; setAdding: (b: boolean) => void; go: (t: Tab) => void; useRecipe: (id: string) => void }) {
   const s = useStore()
   const [f, setF] = useState({ name: '', roaster: '', origin: '', process: '', roast: new Date().toISOString().slice(0, 10), grams: '250' })
   const q = encodeURIComponent
@@ -169,9 +169,12 @@ function Beans({ adding, setAdding, go }: { adding: boolean; setAdding: (b: bool
       return <div className="card" key={b.id}>
         <div className="row between"><h3>{b.name}</h3>{b.example && <span className="tag ex">Example</span>}</div>
         <p className="sub" style={{ margin: 0 }}>{[b.roaster, b.origin, b.process].filter(Boolean).join(' · ')}</p>
-        <div className="grid2"><div className="stat"><b>{daysOff(b.roast)}d</b><span>Off roast</span></div><div className="stat"><b>{b.left}g</b><span>Left of {b.grams}g</span></div></div>
+        <div className="grid2"><div className="stat"><b>{daysOff(b.roast)}d</b><span>Off roast · {restLabel(daysOff(b.roast))}</span></div><div className="stat"><b>{b.left}g</b><span>Left of {b.grams}g</span></div></div>
         <div className="row">{(Object.keys(METHODS) as MethodId[]).map(m => { const gr = METHODS[m].grinder, v = b.grind[`${gr}:${m}`]
           return <span key={m} className={'tag' + (v != null ? ' ok' : '')}>{METHODS[m].name} {v ?? '–'}</span> })}</div>
+        {(() => { const m = RECIPES.map(r => ({ r, s: matchScore(b, r) })).filter(x => x.s > 0).sort((p, q) => q.s - p.s).slice(0, 3)
+          return m.length > 0 && <div className="list" style={{ gap: 6 }}><span className="note">Recipes that fit this bean</span>
+            {m.map(({ r }) => <button key={r.id} className="chip" style={{ textAlign: 'left' }} onClick={() => useRecipe(r.id)}>{METHODS[r.method].name}: {r.name}</button>)}</div> })()}
         <div className="row"><span className="note">Find recipes:</span>
           <a className="link" target="_blank" rel="noopener" href={`https://www.reddit.com/search/?q=${q(key + ' recipe')}`}>Reddit</a>
           <a className="link" target="_blank" rel="noopener" href={`https://www.reddit.com/r/pourover/search/?q=${q(b.name + ' ' + b.origin)}&restrict_sr=1`}>r/pourover</a>

@@ -66,3 +66,15 @@ export const SEED: State = {
 }
 
 export const RECIPES: Recipe[] = [...BUILTIN_RECIPES]
+
+const words = (s: string) => s.toLowerCase().split(/[^a-z]+/).filter(w => w.length > 3)
+/** Score how well a recipe fits a bean from the bean's name, origin and process against the recipe text. */
+export function matchScore(b: Bean, r: Recipe & { beanHint?: string | null }): number {
+  const hay = ` ${[r.name, r.note, r.beanHint ?? ''].join(' ').toLowerCase()} `
+  let s = 0
+  for (const w of words(b.origin)) if (hay.includes(w)) s += 3
+  for (const w of words(b.process)) if (hay.includes(w)) s += 2
+  for (const w of words(b.name + ' ' + b.roaster)) if (hay.includes(w)) s += 2
+  return s
+}
+export const restLabel = (days: number) => days < 5 ? 'Resting' : days <= 28 ? 'Peak window' : 'Aging'
