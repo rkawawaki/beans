@@ -1,0 +1,23 @@
+import { useEffect, useState } from 'react'
+import { SEED, State } from './data'
+
+const KEY = 'beans.v2'
+function load(): State {
+  try { const s = localStorage.getItem(KEY); if (s) return JSON.parse(s) } catch { /* private mode */ }
+  return structuredClone(SEED)
+}
+let state = load()
+const subs = new Set<() => void>()
+
+/** Local-first store. Swap persistence for Supabase sync here without touching the UI. */
+export function update(fn: (s: State) => void) {
+  state = structuredClone(state)
+  fn(state)
+  try { localStorage.setItem(KEY, JSON.stringify(state)) } catch { /* ignore */ }
+  subs.forEach(f => f())
+}
+export function useStore(): State {
+  const [, force] = useState(0)
+  useEffect(() => { const f = () => force(n => n + 1); subs.add(f); return () => { subs.delete(f) } }, [])
+  return state
+}
