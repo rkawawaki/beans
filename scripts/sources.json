@@ -1,8 +1,0 @@
-{
-  "note": "Each source is optional and independent. Reddit RSS needs no credentials. Add more feeds here.",
-  "sources": [
-    { "id": "reddit-pourover", "type": "rss", "url": "https://www.reddit.com/r/pourover/top/.rss?t=day", "label": "r/pourover" },
-    { "id": "reddit-aeropress", "type": "rss", "url": "https://www.reddit.com/r/aeropress/top/.rss?t=day", "label": "r/aeropress" },
-    { "id": "reddit-espresso", "type": "rss", "url": "https://www.reddit.com/r/espresso/top/.rss?t=day", "label": "r/espresso" }
-  ]
-}
