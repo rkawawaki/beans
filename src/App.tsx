@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Bean, GRINDERS, METHODS, MethodId, RECIPES, Recipe, START_CLICKS } from './data'
 import { update, useStore } from './store'
+import { sb, signIn, signOut, syncEnabled } from './sync'
 
 const fmt = (s: number) => { s = Math.max(0, Math.floor(s)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` }
 const daysOff = (d: string) => Math.max(0, Math.floor((Date.now() - new Date(d + 'T12:00:00').getTime()) / 864e5))
@@ -201,8 +202,23 @@ function Gear() {
   return <>
     <div><h1>Gear</h1></div>
     <div className="list">{gear.map(([n, k]) => <div className="item" key={n}><b>{n}</b><span className="note">{k}</span></div>)}</div>
+    {syncEnabled && <SyncCard />}
     <h2>Comandante starting clicks</h2>
     <div className="card">{Object.entries(START_CLICKS).map(([m, v]) => <div className="row between" key={m}><span>{METHODS[m as MethodId].name}</span><span className="num">{v![0]} to {v![1]}</span></div>)}
       <p className="note">Rough guesses to dial in from. Your logged settings per bean replace these. The 064S has no guess: set it once per bean and it is remembered.</p></div>
   </>
+}
+
+function SyncCard() {
+  const [email, setEmail] = useState('')
+  const [who, setWho] = useState<string | null>(null)
+  const [msg, setMsg] = useState('')
+  useEffect(() => { sb!.auth.getUser().then(r => setWho(r.data.user?.email ?? null)) }, [])
+  return <div className="card"><h3>Sync</h3>
+    {who ? <><p className="note">Signed in as {who}. Changes sync to your account.</p>
+      <button className="btn ghost sm" onClick={() => signOut().then(() => setWho(null))}>Sign out</button></>
+    : <><label htmlFor="sync-email">Email<input id="sync-email" type="email" value={email} onChange={e => setEmail(e.target.value)} /></label>
+      <button className="btn" onClick={() => signIn(email).then(r => setMsg(r.error ? r.error.message : 'Check your email for the sign-in link.'))}>Email me a sign-in link</button>
+      {msg && <p className="note">{msg}</p>}</>}
+  </div>
 }
