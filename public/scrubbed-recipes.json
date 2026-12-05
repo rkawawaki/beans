@@ -1,5 +1,67 @@
 [
  {
+  "id": "s-kasuya-hybrid-switch",
+  "method": "switch",
+  "name": "Kasuya hybrid Switch",
+  "by": "Tetsu Kasuya (via Honest Coffee Guide)",
+  "src": "scrubbed",
+  "dose": 20,
+  "ratio": 14,
+  "temp": 93,
+  "steps": [
+   [
+    0,
+    0.2143,
+    "Bloom 60g"
+   ],
+   [
+    45,
+    0.4286,
+    "Spiral pour to 120g"
+   ],
+   [
+    75,
+    1,
+    "Cool kettle to 70C, close switch, pour to 280g"
+   ],
+   [
+    95,
+    1,
+    "Hold 10s, open switch to drain"
+   ]
+  ],
+  "note": "Medium-fine grind, medium roast. Bloom wait and exact times are not given by the source, so timings are approximate. Total about 3:05. Add a splash of hot water if too strong.",
+  "url": "https://honestcoffeeguide.com/brew-recipes/tetsu-kasuya-hybrid-method/",
+  "beanHint": "medium roast",
+  "fetchedAt": "2026-12-05"
+ },
+ {
+  "id": "s-3fe-espresso",
+  "method": "espresso",
+  "name": "3FE espresso 18 to 36",
+  "by": "3FE",
+  "src": "scrubbed",
+  "dose": 18,
+  "ratio": 2,
+  "temp": 93,
+  "steps": [
+   [
+    0,
+    0,
+    "Start shot"
+   ],
+   [
+    28,
+    1,
+    "Stop at 36g"
+   ]
+  ],
+  "note": "Finely ground, aim for 25-30s. Adjust grind if the shot runs outside that window. Classic starting point for the Profitec Move.",
+  "url": "https://3fe.com/pages/espresso-brew-guide",
+  "beanHint": null,
+  "fetchedAt": "2026-12-05"
+ },
+ {
   "id": "s-kaldis-switch",
   "method": "switch",
   "name": "Switch Pour Over (closed bloom, then release)",
