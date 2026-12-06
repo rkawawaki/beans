@@ -1,5 +1,113 @@
 [
  {
+  "id": "s-wac2023-tay",
+  "method": "aeropress",
+  "name": "Tay Wipvasutt double brew (WAC 2023)",
+  "by": "Tay Wipvasutt / AeroPress",
+  "src": "scrubbed",
+  "dose": 18,
+  "ratio": 8.56,
+  "temp": 89,
+  "steps": [
+   [
+    0,
+    0.36,
+    "16 g coffee, pour 55 g hot water, stir 5s"
+   ],
+   [
+    30,
+    0.36,
+    "Plunger in, press 10s (about 35 g yield)"
+   ],
+   [
+    65,
+    0.68,
+    "Add 2 g coffee, 50 g hot water, add first yield, stir"
+   ],
+   [
+    130,
+    0.68,
+    "Press 10s (about 80-85 g yield)"
+   ],
+   [
+    150,
+    1,
+    "Dilute to 154 g total with room-temp then hot water"
+   ]
+  ],
+  "note": "Two-stage brew with 3 filters. Page describes it as sweet, juicy and silky. Timings are approximate clock marks from the page.",
+  "url": "https://aeropress.com/blogs/w-a-c-aeropress-recipes/1st-tay-wipvasutt-thailand-2023",
+  "beanHint": null,
+  "fetchedAt": "2026-12-06"
+ },
+ {
+  "id": "s-prima-switch",
+  "method": "switch",
+  "name": "Prima Switch three-pour",
+  "by": "Prima Coffee",
+  "src": "scrubbed",
+  "dose": 20,
+  "ratio": 15,
+  "temp": 99,
+  "steps": [
+   [
+    0,
+    0.267,
+    "Closed. Pre-wet 80 g, swirl, bloom"
+   ],
+   [
+    45,
+    0.267,
+    "Open the Switch"
+   ],
+   [
+    50,
+    0.633,
+    "Pour slowly from high to 190 g"
+   ],
+   [
+    105,
+    1,
+    "Pour final 110 g, give a spin"
+   ],
+   [
+    225,
+    1,
+    "Drawdown done"
+   ]
+  ],
+  "note": "Medium grind, V60 02 filter, hot water (about 211F). Drains by roughly 3:45.",
+  "url": "https://prima-coffee.com/blog/hario-switch-brewing-guide",
+  "beanHint": null,
+  "fetchedAt": "2026-12-06"
+ },
+ {
+  "id": "s-clive-espresso",
+  "method": "espresso",
+  "name": "Clive baseline 1:1.5",
+  "by": "Clive Coffee",
+  "src": "scrubbed",
+  "dose": 20,
+  "ratio": 1.5,
+  "temp": 93,
+  "steps": [
+   [
+    0,
+    1,
+    "Start shot"
+   ],
+   [
+    30,
+    1,
+    "Stop at about 30 g out"
+   ]
+  ],
+  "note": "20 g in, 30 g out, 25 to 35s. Grind finer to slow, coarser to speed up. Slightly longer shots for lighter roasts. Source gives no temperature.",
+  "url": "https://clivecoffee.com/blogs/learn/how-to-make-great-espresso",
+  "beanHint": "Lighter roasts suit slightly longer shots",
+  "fetchedAt": "2026-12-06"
+ },
+ {
   "id": "s-kasuya-hybrid-switch",
   "method": "switch",
   "name": "Kasuya hybrid Switch",
