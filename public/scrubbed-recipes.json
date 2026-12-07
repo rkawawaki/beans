@@ -1,5 +1,31 @@
 [
  {
+  "id": "s-3fe-espresso",
+  "method": "espresso",
+  "name": "3FE Espresso 1:2",
+  "by": "3FE Coffee",
+  "src": "scrubbed",
+  "dose": 18,
+  "ratio": 2,
+  "temp": 93,
+  "steps": [
+   [
+    0,
+    1,
+    "Start shot"
+   ],
+   [
+    28,
+    1,
+    "Stop at 36g (25 to 30s)"
+   ]
+  ],
+  "note": "Fine grind; adjust if the shot runs outside 25 to 30 seconds.",
+  "url": "https://3fe.com/brew-guides/espresso",
+  "beanHint": null,
+  "fetchedAt": "2026-12-07"
+ },
+ {
   "id": "s-wac2023-tay",
   "method": "aeropress",
   "name": "Tay Wipvasutt double brew (WAC 2023)",
