@@ -1,5 +1,31 @@
 [
  {
+  "id": "s-clive-espresso-1-1.5",
+  "method": "espresso",
+  "name": "Clive 20g to 30g",
+  "by": "Clive Coffee",
+  "src": "scrubbed",
+  "dose": 20,
+  "ratio": 1.5,
+  "temp": 93,
+  "steps": [
+   [
+    0,
+    1,
+    "Start shot"
+   ],
+   [
+    28,
+    1,
+    "Stop at about 28s, 30g out"
+   ]
+  ],
+  "note": "Short 1:1.5 shot in 25 to 30s. Grind finer to slow and extract more, coarser to speed up. Source gives no temperature, 93 assumed.",
+  "url": "https://clivecoffee.com/blogs/learn/the-perfect-espresso-recipe",
+  "beanHint": null,
+  "fetchedAt": "2026-12-08"
+ },
+ {
   "id": "s-3fe-espresso",
   "method": "espresso",
   "name": "3FE Espresso 1:2",
