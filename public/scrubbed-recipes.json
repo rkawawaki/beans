@@ -1,5 +1,247 @@
 [
  {
+  "id": "s-lacabra-v60",
+  "method": "v60",
+  "name": "La Cabra V60",
+  "by": "La Cabra",
+  "src": "scrubbed",
+  "dose": 15,
+  "ratio": 16.67,
+  "temp": 96,
+  "steps": [
+   [
+    0,
+    0.24,
+    "Bloom with 60g"
+   ],
+   [
+    45,
+    0.62,
+    "Pour to 155g"
+   ],
+   [
+    90,
+    1,
+    "Pour to 250g"
+   ],
+   [
+    180,
+    1,
+    "Drawdown done"
+   ]
+  ],
+  "note": "Medium-fine grind, rinse the filter first. About 3 minutes total. Uses soft purified water (30-50 ppm).",
+  "url": "https://us.lacabra.com/pages/v60-brew-guide",
+  "beanHint": null,
+  "fetchedAt": "2026-12-10"
+ },
+ {
+  "id": "s-fukahori-switch",
+  "method": "switch",
+  "name": "Easy Switch (Emi Fukahori)",
+  "by": "Emi Fukahori via European Coffee Trip",
+  "src": "scrubbed",
+  "dose": 14,
+  "ratio": 14.29,
+  "temp": 93,
+  "steps": [
+   [
+    0,
+    0.25,
+    "Valve closed. Pour 50g bloom"
+   ],
+   [
+    30,
+    0.25,
+    "Open valve"
+   ],
+   [
+    30,
+    1,
+    "Pour 150g in one continuous pour to center"
+   ],
+   [
+    70,
+    1,
+    "Pour finished"
+   ],
+   [
+    140,
+    1,
+    "Drawdown done"
+   ]
+  ],
+  "note": "Written for Comandante at 25 clicks. Single continuous centered pour after the bloom.",
+  "url": "https://europeancoffeetrip.com/easy-hario-switch-recipe-emi-fukahor/",
+  "beanHint": null,
+  "fetchedAt": "2026-12-10"
+ },
+ {
+  "id": "s-partners-switch",
+  "method": "switch",
+  "name": "Partners Switch",
+  "by": "Partners Coffee",
+  "src": "scrubbed",
+  "dose": 15,
+  "ratio": 16.0,
+  "temp": 96,
+  "steps": [
+   [
+    0,
+    0.125,
+    "Valve open. Pour 30g bloom"
+   ],
+   [
+    40,
+    0.583,
+    "Pour to 140g in small circles"
+   ],
+   [
+    75,
+    1,
+    "Close valve. Pour to 240g"
+   ],
+   [
+    150,
+    1,
+    "Open valve, drain"
+   ],
+   [
+    240,
+    1,
+    "Done"
+   ]
+  ],
+  "note": "Medium-fine grind. Source gives 195-205F; 96C is the midpoint-ish pick. Source timings are slightly inconsistent, so treat as a starting point.",
+  "url": "https://help.partnerscoffee.com/en-US/hario-switch-413861",
+  "beanHint": null,
+  "fetchedAt": "2026-12-10"
+ },
+ {
+  "id": "s-sample-switch",
+  "method": "switch",
+  "name": "Sample Coffee Switch",
+  "by": "Sample Coffee",
+  "src": "scrubbed",
+  "dose": 15,
+  "ratio": 16.67,
+  "temp": 93,
+  "steps": [
+   [
+    0,
+    0.6,
+    "Valve open. Pour 150g bloom, stir gently"
+   ],
+   [
+    60,
+    1,
+    "Close valve. Pour 100g, steep"
+   ],
+   [
+    120,
+    1,
+    "Open valve, drain"
+   ],
+   [
+    300,
+    1,
+    "Drawdown done"
+   ]
+  ],
+  "note": "Source gives just-off-boil water and no grind size, so 93C is a default. Drawdown takes about 3 to 3.5 minutes.",
+  "url": "https://samplecoffee.com.au/brewguides/hario-switch",
+  "beanHint": null,
+  "fetchedAt": "2026-12-10"
+ },
+ {
+  "id": "s-ryohji-hope-aeropress",
+  "method": "aeropress",
+  "name": "Ryohji Hope Inverted",
+  "by": "Ryohji Hope",
+  "src": "scrubbed",
+  "dose": 18,
+  "ratio": 10.0,
+  "temp": 80,
+  "steps": [
+   [
+    0,
+    0.833,
+    "Inverted. Pour 150g of 80C water by 0:15, stir"
+   ],
+   [
+    60,
+    0.833,
+    "Cap, flip onto cup"
+   ],
+   [
+    75,
+    0.833,
+    "Press until the hiss"
+   ],
+   [
+    95,
+    1,
+    "Add 30g of 80C water to the cup, stir"
+   ]
+  ],
+  "note": "Medium grind, about 25 clicks on a Comandante. Three rinsed paper filters. Low temp, bypass at the end.",
+  "url": "https://cdn.shopify.com/s/files/1/1097/5586/files/Ryohji_Hope_-_AeroPress_Recipe.pdf",
+  "beanHint": null,
+  "fetchedAt": "2026-12-10"
+ },
+ {
+  "id": "s-perc-espresso",
+  "method": "espresso",
+  "name": "Perc 1:2 Espresso",
+  "by": "Perc Coffee",
+  "src": "scrubbed",
+  "dose": 18,
+  "ratio": 2.0,
+  "temp": 93,
+  "steps": [
+   [
+    0,
+    1,
+    "Start shot"
+   ],
+   [
+    30,
+    1,
+    "Stop at about 30s"
+   ]
+  ],
+  "note": "Source says to grind super-fine. Temperature not stated, so 93 default.",
+  "url": "https://perccoffee.com/pages/espresso",
+  "beanHint": null,
+  "fetchedAt": "2026-12-10"
+ },
+ {
+  "id": "s-sightglass-espresso",
+  "method": "espresso",
+  "name": "Sightglass Starting Shot",
+  "by": "Sightglass Coffee",
+  "src": "scrubbed",
+  "dose": 18,
+  "ratio": 2.0,
+  "temp": 93,
+  "steps": [
+   [
+    0,
+    1,
+    "Start shot"
+   ],
+   [
+    29,
+    1,
+    "Stop between 27 and 31s"
+   ]
+  ],
+  "note": "Bitter: coarsen or pull shorter. Sour: grind finer or pull longer. Rest beans at least 4 days. Source warns water above 202F turns bitter.",
+  "url": "https://sightglasscoffee.com/blogs/blog/the-sightglass-espresso-guide-dialing-in-by-taste",
+  "beanHint": null,
+  "fetchedAt": "2026-12-10"
+ },
+ {
   "id": "s-clive-espresso-1-1.5",
   "method": "espresso",
   "name": "Clive 20g to 30g",
