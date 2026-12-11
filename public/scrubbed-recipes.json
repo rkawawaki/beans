@@ -1,806 +1,961 @@
 [
- {
-  "id": "s-lacabra-v60",
-  "method": "v60",
-  "name": "La Cabra V60",
-  "by": "La Cabra",
-  "src": "scrubbed",
-  "dose": 15,
-  "ratio": 16.67,
-  "temp": 96,
-  "steps": [
-   [
-    0,
-    0.24,
-    "Bloom with 60g"
-   ],
-   [
-    45,
-    0.62,
-    "Pour to 155g"
-   ],
-   [
-    90,
-    1,
-    "Pour to 250g"
-   ],
-   [
-    180,
-    1,
-    "Drawdown done"
-   ]
-  ],
-  "note": "Medium-fine grind, rinse the filter first. About 3 minutes total. Uses soft purified water (30-50 ppm).",
-  "url": "https://us.lacabra.com/pages/v60-brew-guide",
-  "beanHint": null,
-  "fetchedAt": "2026-12-10"
- },
- {
-  "id": "s-fukahori-switch",
-  "method": "switch",
-  "name": "Easy Switch (Emi Fukahori)",
-  "by": "Emi Fukahori via European Coffee Trip",
-  "src": "scrubbed",
-  "dose": 14,
-  "ratio": 14.29,
-  "temp": 93,
-  "steps": [
-   [
-    0,
-    0.25,
-    "Valve closed. Pour 50g bloom"
-   ],
-   [
-    30,
-    0.25,
-    "Open valve"
-   ],
-   [
-    30,
-    1,
-    "Pour 150g in one continuous pour to center"
-   ],
-   [
-    70,
-    1,
-    "Pour finished"
-   ],
-   [
-    140,
-    1,
-    "Drawdown done"
-   ]
-  ],
-  "note": "Written for Comandante at 25 clicks. Single continuous centered pour after the bloom.",
-  "url": "https://europeancoffeetrip.com/easy-hario-switch-recipe-emi-fukahor/",
-  "beanHint": null,
-  "fetchedAt": "2026-12-10"
- },
- {
-  "id": "s-partners-switch",
-  "method": "switch",
-  "name": "Partners Switch",
-  "by": "Partners Coffee",
-  "src": "scrubbed",
-  "dose": 15,
-  "ratio": 16.0,
-  "temp": 96,
-  "steps": [
-   [
-    0,
-    0.125,
-    "Valve open. Pour 30g bloom"
-   ],
-   [
-    40,
-    0.583,
-    "Pour to 140g in small circles"
-   ],
-   [
-    75,
-    1,
-    "Close valve. Pour to 240g"
-   ],
-   [
-    150,
-    1,
-    "Open valve, drain"
-   ],
-   [
-    240,
-    1,
-    "Done"
-   ]
-  ],
-  "note": "Medium-fine grind. Source gives 195-205F; 96C is the midpoint-ish pick. Source timings are slightly inconsistent, so treat as a starting point.",
-  "url": "https://help.partnerscoffee.com/en-US/hario-switch-413861",
-  "beanHint": null,
-  "fetchedAt": "2026-12-10"
- },
- {
-  "id": "s-sample-switch",
-  "method": "switch",
-  "name": "Sample Coffee Switch",
-  "by": "Sample Coffee",
-  "src": "scrubbed",
-  "dose": 15,
-  "ratio": 16.67,
-  "temp": 93,
-  "steps": [
-   [
-    0,
-    0.6,
-    "Valve open. Pour 150g bloom, stir gently"
-   ],
-   [
-    60,
-    1,
-    "Close valve. Pour 100g, steep"
-   ],
-   [
-    120,
-    1,
-    "Open valve, drain"
-   ],
-   [
-    300,
-    1,
-    "Drawdown done"
-   ]
-  ],
-  "note": "Source gives just-off-boil water and no grind size, so 93C is a default. Drawdown takes about 3 to 3.5 minutes.",
-  "url": "https://samplecoffee.com.au/brewguides/hario-switch",
-  "beanHint": null,
-  "fetchedAt": "2026-12-10"
- },
- {
-  "id": "s-ryohji-hope-aeropress",
-  "method": "aeropress",
-  "name": "Ryohji Hope Inverted",
-  "by": "Ryohji Hope",
-  "src": "scrubbed",
-  "dose": 18,
-  "ratio": 10.0,
-  "temp": 80,
-  "steps": [
-   [
-    0,
-    0.833,
-    "Inverted. Pour 150g of 80C water by 0:15, stir"
-   ],
-   [
-    60,
-    0.833,
-    "Cap, flip onto cup"
-   ],
-   [
-    75,
-    0.833,
-    "Press until the hiss"
-   ],
-   [
-    95,
-    1,
-    "Add 30g of 80C water to the cup, stir"
-   ]
-  ],
-  "note": "Medium grind, about 25 clicks on a Comandante. Three rinsed paper filters. Low temp, bypass at the end.",
-  "url": "https://cdn.shopify.com/s/files/1/1097/5586/files/Ryohji_Hope_-_AeroPress_Recipe.pdf",
-  "beanHint": null,
-  "fetchedAt": "2026-12-10"
- },
- {
-  "id": "s-perc-espresso",
-  "method": "espresso",
-  "name": "Perc 1:2 Espresso",
-  "by": "Perc Coffee",
-  "src": "scrubbed",
-  "dose": 18,
-  "ratio": 2.0,
-  "temp": 93,
-  "steps": [
-   [
-    0,
-    1,
-    "Start shot"
-   ],
-   [
-    30,
-    1,
-    "Stop at about 30s"
-   ]
-  ],
-  "note": "Source says to grind super-fine. Temperature not stated, so 93 default.",
-  "url": "https://perccoffee.com/pages/espresso",
-  "beanHint": null,
-  "fetchedAt": "2026-12-10"
- },
- {
-  "id": "s-sightglass-espresso",
-  "method": "espresso",
-  "name": "Sightglass Starting Shot",
-  "by": "Sightglass Coffee",
-  "src": "scrubbed",
-  "dose": 18,
-  "ratio": 2.0,
-  "temp": 93,
-  "steps": [
-   [
-    0,
-    1,
-    "Start shot"
-   ],
-   [
-    29,
-    1,
-    "Stop between 27 and 31s"
-   ]
-  ],
-  "note": "Bitter: coarsen or pull shorter. Sour: grind finer or pull longer. Rest beans at least 4 days. Source warns water above 202F turns bitter.",
-  "url": "https://sightglasscoffee.com/blogs/blog/the-sightglass-espresso-guide-dialing-in-by-taste",
-  "beanHint": null,
-  "fetchedAt": "2026-12-10"
- },
- {
-  "id": "s-clive-espresso-1-1.5",
-  "method": "espresso",
-  "name": "Clive 20g to 30g",
-  "by": "Clive Coffee",
-  "src": "scrubbed",
-  "dose": 20,
-  "ratio": 1.5,
-  "temp": 93,
-  "steps": [
-   [
-    0,
-    1,
-    "Start shot"
-   ],
-   [
-    28,
-    1,
-    "Stop at about 28s, 30g out"
-   ]
-  ],
-  "note": "Short 1:1.5 shot in 25 to 30s. Grind finer to slow and extract more, coarser to speed up. Source gives no temperature, 93 assumed.",
-  "url": "https://clivecoffee.com/blogs/learn/the-perfect-espresso-recipe",
-  "beanHint": null,
-  "fetchedAt": "2026-12-08"
- },
- {
-  "id": "s-3fe-espresso",
-  "method": "espresso",
-  "name": "3FE Espresso 1:2",
-  "by": "3FE Coffee",
-  "src": "scrubbed",
-  "dose": 18,
-  "ratio": 2,
-  "temp": 93,
-  "steps": [
-   [
-    0,
-    1,
-    "Start shot"
-   ],
-   [
-    28,
-    1,
-    "Stop at 36g (25 to 30s)"
-   ]
-  ],
-  "note": "Fine grind; adjust if the shot runs outside 25 to 30 seconds.",
-  "url": "https://3fe.com/brew-guides/espresso",
-  "beanHint": null,
-  "fetchedAt": "2026-12-07"
- },
- {
-  "id": "s-wac2023-tay",
-  "method": "aeropress",
-  "name": "Tay Wipvasutt double brew (WAC 2023)",
-  "by": "Tay Wipvasutt / AeroPress",
-  "src": "scrubbed",
-  "dose": 18,
-  "ratio": 8.56,
-  "temp": 89,
-  "steps": [
-   [
-    0,
-    0.36,
-    "16 g coffee, pour 55 g hot water, stir 5s"
-   ],
-   [
-    30,
-    0.36,
-    "Plunger in, press 10s (about 35 g yield)"
-   ],
-   [
-    65,
-    0.68,
-    "Add 2 g coffee, 50 g hot water, add first yield, stir"
-   ],
-   [
-    130,
-    0.68,
-    "Press 10s (about 80-85 g yield)"
-   ],
-   [
-    150,
-    1,
-    "Dilute to 154 g total with room-temp then hot water"
-   ]
-  ],
-  "note": "Two-stage brew with 3 filters. Page describes it as sweet, juicy and silky. Timings are approximate clock marks from the page.",
-  "url": "https://aeropress.com/blogs/w-a-c-aeropress-recipes/1st-tay-wipvasutt-thailand-2023",
-  "beanHint": null,
-  "fetchedAt": "2026-12-06"
- },
- {
-  "id": "s-prima-switch",
-  "method": "switch",
-  "name": "Prima Switch three-pour",
-  "by": "Prima Coffee",
-  "src": "scrubbed",
-  "dose": 20,
-  "ratio": 15,
-  "temp": 99,
-  "steps": [
-   [
-    0,
-    0.267,
-    "Closed. Pre-wet 80 g, swirl, bloom"
-   ],
-   [
-    45,
-    0.267,
-    "Open the Switch"
-   ],
-   [
-    50,
-    0.633,
-    "Pour slowly from high to 190 g"
-   ],
-   [
-    105,
-    1,
-    "Pour final 110 g, give a spin"
-   ],
-   [
-    225,
-    1,
-    "Drawdown done"
-   ]
-  ],
-  "note": "Medium grind, V60 02 filter, hot water (about 211F). Drains by roughly 3:45.",
-  "url": "https://prima-coffee.com/blog/hario-switch-brewing-guide",
-  "beanHint": null,
-  "fetchedAt": "2026-12-06"
- },
- {
-  "id": "s-clive-espresso",
-  "method": "espresso",
-  "name": "Clive baseline 1:1.5",
-  "by": "Clive Coffee",
-  "src": "scrubbed",
-  "dose": 20,
-  "ratio": 1.5,
-  "temp": 93,
-  "steps": [
-   [
-    0,
-    1,
-    "Start shot"
-   ],
-   [
-    30,
-    1,
-    "Stop at about 30 g out"
-   ]
-  ],
-  "note": "20 g in, 30 g out, 25 to 35s. Grind finer to slow, coarser to speed up. Slightly longer shots for lighter roasts. Source gives no temperature.",
-  "url": "https://clivecoffee.com/blogs/learn/how-to-make-great-espresso",
-  "beanHint": "Lighter roasts suit slightly longer shots",
-  "fetchedAt": "2026-12-06"
- },
- {
-  "id": "s-kasuya-hybrid-switch",
-  "method": "switch",
-  "name": "Kasuya hybrid Switch",
-  "by": "Tetsu Kasuya (via Honest Coffee Guide)",
-  "src": "scrubbed",
-  "dose": 20,
-  "ratio": 14,
-  "temp": 93,
-  "steps": [
-   [
-    0,
-    0.2143,
-    "Bloom 60g"
-   ],
-   [
-    45,
-    0.4286,
-    "Spiral pour to 120g"
-   ],
-   [
-    75,
-    1,
-    "Cool kettle to 70C, close switch, pour to 280g"
-   ],
-   [
-    95,
-    1,
-    "Hold 10s, open switch to drain"
-   ]
-  ],
-  "note": "Medium-fine grind, medium roast. Bloom wait and exact times are not given by the source, so timings are approximate. Total about 3:05. Add a splash of hot water if too strong.",
-  "url": "https://honestcoffeeguide.com/brew-recipes/tetsu-kasuya-hybrid-method/",
-  "beanHint": "medium roast",
-  "fetchedAt": "2026-12-05"
- },
- {
-  "id": "s-3fe-espresso",
-  "method": "espresso",
-  "name": "3FE espresso 18 to 36",
-  "by": "3FE",
-  "src": "scrubbed",
-  "dose": 18,
-  "ratio": 2,
-  "temp": 93,
-  "steps": [
-   [
-    0,
-    0,
-    "Start shot"
-   ],
-   [
-    28,
-    1,
-    "Stop at 36g"
-   ]
-  ],
-  "note": "Finely ground, aim for 25-30s. Adjust grind if the shot runs outside that window. Classic starting point for the Profitec Move.",
-  "url": "https://3fe.com/pages/espresso-brew-guide",
-  "beanHint": null,
-  "fetchedAt": "2026-12-05"
- },
- {
-  "id": "s-kaldis-switch",
-  "method": "switch",
-  "name": "Switch Pour Over (closed bloom, then release)",
-  "by": "Kaldi's Coffee",
-  "src": "scrubbed",
-  "dose": 16,
-  "ratio": 16,
-  "temp": 98,
-  "steps": [
-   [
-    0,
-    0.1875,
-    "Valve closed. Bloom 48g, swirl"
-   ],
-   [
-    90,
-    1,
-    "Unlock. Pour ~75g fast, then gently to 256g"
-   ],
-   [
-    210,
-    1,
-    "Drawdown done (about 3:00-4:00)"
-   ]
-  ],
-  "note": "Medium-fine. Water 96-100C for light to medium roasts, lower (about 91-93C) for dark. Grind finer if flow is too fast, coarser if it stalls.",
-  "url": "https://kaldiscoffee.com/blogs/recipes/hario-switch-pour-over-coffee-recipe",
-  "beanHint": "Light to medium roast",
-  "fetchedAt": "2026-12-04"
- },
- {
-  "id": "s-beanbox-espresso-dialin",
-  "method": "espresso",
-  "name": "Medium Roast 1:2 Dial-In Baseline",
-  "by": "Bean Box",
-  "src": "scrubbed",
-  "dose": 18,
-  "ratio": 2,
-  "temp": 93,
-  "steps": [
-   [
-    0,
-    1,
-    "Start shot"
-   ],
-   [
-    28,
-    1,
-    "Stop at 25-30s"
-   ]
-  ],
-  "note": "18g to 36g. Under 20s go finer, over 35s go coarser. Sour: finer one notch; bitter: coarser. Light roasts: 95-96C and 1:2.5-1:3; dark: 90-92C and 1:1.5-1:2.",
-  "url": "https://beanbox.com/blog/dial-in-espresso",
-  "beanHint": "Medium roast, 5-10 days off roast",
-  "fetchedAt": "2026-12-04"
- },
- {
-  "id": "s-wac2025-nemopop",
-  "method": "aeropress",
-  "name": "Nemo Pop (WAC 2025 winner)",
-  "by": "Constance Romero / AeroPress",
-  "src": "scrubbed",
-  "dose": 18,
-  "ratio": 9.44,
-  "temp": 84,
-  "steps": [
-   [
-    0,
-    0.59,
-    "Pour 100g at 84C onto grounds (70g of 50C bypass water already in server)"
-   ],
-   [
-    25,
-    0.59,
-    "Stir NSNS-WEWE"
-   ],
-   [
-    50,
-    0.59,
-    "Gentle press, about 20s"
-   ],
-   [
-    70,
-    1,
-    "Serve (bypass water already in server)"
-   ]
-  ],
-  "note": "Concentrate style. Source used Comandante at 31 clicks with sifted grounds, slow grind, low-ppm water. Flow control cap with two filters.",
-  "url": "https://aeropress.com/blogs/w-a-c-aeropress-recipes/1st-nemo-pop-australia-2025",
-  "beanHint": "Light roast, competition style",
-  "fetchedAt": "2026-12-03"
- },
- {
-  "id": "s-wac2022-jibbi",
-  "method": "aeropress",
-  "name": "Jibbi Little 2022",
-  "by": "Jibbi Little / AeroPress",
-  "src": "scrubbed",
-  "dose": 18,
-  "ratio": 8.33,
-  "temp": 92,
-  "steps": [
-   [
-    0,
-    0.63,
-    "Pour 94g, stir gently 12 times (20g cold water already in server)"
-   ],
-   [
-    80,
-    0.63,
-    "Cap on plunger"
-   ],
-   [
-    90,
-    0.63,
-    "Press gently"
-   ],
-   [
-    120,
-    1,
-    "Top up with about 90C water to 150g total"
-   ]
-  ],
-  "note": "Very coarse then fine two-stage grind, fines sifted out (source used a Kinu at 4). Aim for TDS about 1.3 to 1.35.",
-  "url": "https://aeropress.com/blogs/aeropress-recipes/wac-2022-champion-jibbi-little",
-  "beanHint": "Light roast, competition style",
-  "fetchedAt": "2026-12-03"
- },
- {
-  "id": "s-outpost-kasuya-devil",
-  "method": "switch",
-  "name": "Kasuya Devil's Recipe",
-  "by": "Tetsu Kasuya / Outpost Coffee",
-  "src": "scrubbed",
-  "dose": 20,
-  "ratio": 14,
-  "temp": 93,
-  "steps": [
-   [
-    0,
-    0.214,
-    "Valve open. Pour 60g, drain"
-   ],
-   [
-    30,
-    0.429,
-    "Pour 60g, drain"
-   ],
-   [
-    75,
-    1,
-    "Close valve, add 160g at 70C, steep 30s"
-   ],
-   [
-    105,
-    1,
-    "Open valve, drain"
-   ],
-   [
-    180,
-    1,
-    "Done"
-   ]
-  ],
-  "note": "Slightly finer than usual pour-over grind. Adjust grind so the whole brew takes about 3:00. First pours at 90-95C, immersion water cooled to 70C.",
-  "url": "https://outpostcoffee.com/blogs/brew-at-home/tetsu-kasuyas-hario-switch-recipe-for-perfect-coffee",
-  "beanHint": "Light to medium roast, fruity coffees",
-  "fetchedAt": "2026-12-03"
- },
- {
-  "id": "s-basicbarista-v60-2026",
-  "method": "v60",
-  "name": "Basic V60 (2026 update)",
-  "by": "The Basic Barista",
-  "src": "scrubbed",
-  "dose": 20,
-  "ratio": 15,
-  "temp": 98,
-  "steps": [
-   [
-    0,
-    0.167,
-    "Bloom 50g"
-   ],
-   [
-    40,
-    0.333,
-    "Pour to 100g"
-   ],
-   [
-    60,
-    0.5,
-    "Pour to 150g"
-   ],
-   [
-    80,
-    0.75,
-    "Pour to 225g"
-   ],
-   [
-    100,
-    1,
-    "Final pour to 300g"
-   ],
-   [
-    150,
-    1,
-    "Drawdown done"
-   ]
-  ],
-  "note": "Fine grind, finer than classic V60 and close to table salt. Source uses a Drip Assist. Total time 2:00 to 2:30.",
-  "url": "https://thebasicbarista.com/blogs/recipes/basic-hario-v60-recipe-updated-for-2026",
-  "beanHint": "Light roast",
-  "fetchedAt": "2026-12-03"
- },
- {
-  "id": "s-poursteady-v60",
-  "method": "v60",
-  "name": "Poursteady Favorite V60",
-  "by": "Poursteady",
-  "src": "scrubbed",
-  "dose": 21,
-  "ratio": 14.29,
-  "temp": 96,
-  "steps": [
-   [
-    0,
-    0.167,
-    "Bloom 50g"
-   ],
-   [
-    40,
-    0.5,
-    "Pour to 150g"
-   ],
-   [
-    75,
-    0.833,
-    "Pour to 250g"
-   ],
-   [
-    105,
-    1,
-    "Final pour to 300g"
-   ],
-   [
-    180,
-    1,
-    "Drawdown done"
-   ]
-  ],
-  "note": "Medium-fine, sand-like. Best 10-14 days off roast. All water in by 2:00, drawdown 2:30 to 3:30. Rinse filter first.",
-  "url": "https://poursteady.com/education/our-favorite-v60-recipe/",
-  "beanHint": "Medium roast, 10-14 days rested",
-  "fetchedAt": "2026-12-03"
- },
- {
-  "id": "s-beanbox-forgiving-v60",
-  "method": "v60",
-  "name": "Forgiving Daily V60",
-  "by": "Bean Box",
-  "src": "scrubbed",
-  "dose": 20,
-  "ratio": 16,
-  "temp": 94,
-  "steps": [
-   [
-    0,
-    0.125,
-    "Bloom 40g, wait 30-45s"
-   ],
-   [
-    45,
-    1,
-    "Pour the rest in 2-3 short pours"
-   ],
-   [
-    180,
-    1,
-    "Drawdown done"
-   ]
-  ],
-  "note": "Medium-fine like table salt. Boil then wait 30s before pouring. Target 3:00-3:30, anywhere 2:30-4:30 is fine. Source does not give exact pour split.",
-  "url": "https://beanbox.com/blog/forgiving-v60-recipe",
-  "beanHint": "Any roast",
-  "fetchedAt": "2026-12-03"
- },
- {
-  "id": "s-methodical-house-espresso",
-  "method": "espresso",
-  "name": "Methodical House 1:2",
-  "by": "Methodical Coffee",
-  "src": "scrubbed",
-  "dose": 18,
-  "ratio": 2,
-  "temp": 93,
-  "steps": [
-   [
-    0,
-    1,
-    "Start shot"
-   ],
-   [
-    32,
-    1,
-    "Stop at 36g out"
-   ]
-  ],
-  "note": "Grind fine but not extra fine, like ground cinnamon. If it hits yield well under 32s go finer, well over go coarser. Source gives no temperature (default 93).",
-  "url": "https://methodicalcoffee.com/blogs/brew-guides/how-to-pull-a-shot-of-espresso",
-  "beanHint": "Milk drinks, medium roast",
-  "fetchedAt": "2026-12-03"
- },
- {
-  "id": "s-drinktrade-dial-in-espresso",
-  "method": "espresso",
-  "name": "Trade Dial-In Shot",
-  "by": "Trade Coffee",
-  "src": "scrubbed",
-  "dose": 18,
-  "ratio": 2,
-  "temp": 93,
-  "steps": [
-   [
-    0,
-    1,
-    "Start shot, first drops at 4-5s"
-   ],
-   [
-    30,
-    1,
-    "Stop around 36g out"
-   ]
-  ],
-  "note": "Window is 30-40g yield in 25-35s. Under 25s or sour: finer. Over 35s or bitter: coarser. One change at a time. Source gives no temperature (default 93).",
-  "url": "https://www.drinktrade.com/blogs/education/dial-in-espresso-recipe",
-  "beanHint": "Any roast",
-  "fetchedAt": "2026-12-03"
- }
+  {
+    "id": "s-lacolombe-pourover",
+    "method": "v60",
+    "name": "La Colombe V60",
+    "by": "La Colombe",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 16.5,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        0.12,
+        "Bloom with 40g"
+      ],
+      [
+        30,
+        1,
+        "Pour in circles to 330g"
+      ],
+      [
+        150,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Grind fine, about table salt. About 2:30 total; bloom 20-40s.",
+    "url": "https://lacolombe.com/pages/pourover-brew-guide",
+    "beanHint": null,
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "id": "s-wac2022-derutter",
+    "method": "aeropress",
+    "name": "WAC 2022 Simon Derutter (2nd)",
+    "by": "Simon Derutter",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 10.33,
+    "temp": 90,
+    "steps": [
+      [
+        0,
+        0.75,
+        "Standard. Add 140g, insert plunger"
+      ],
+      [
+        75,
+        0.75,
+        "Press for 30s"
+      ],
+      [
+        105,
+        1,
+        "Top up with about 46g"
+      ]
+    ],
+    "note": "Comandante about 23 clicks. 140g brew plus about 46g added after pressing.",
+    "url": "https://aeropress.com/blogs/w-a-c-aeropress-recipes/2nd-simon-derutter-belgium-2022",
+    "beanHint": null,
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "id": "s-wac2021-bsmith",
+    "method": "aeropress",
+    "name": "WAC 2021 Brandon Smith (3rd)",
+    "by": "Brandon Smith",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 12.22,
+    "temp": 88,
+    "steps": [
+      [
+        0,
+        0.64,
+        "Inverted. Pour 140g in 10s, stir 5x"
+      ],
+      [
+        85,
+        0.64,
+        "Flip, swirl once"
+      ],
+      [
+        90,
+        0.64,
+        "Press through the hiss"
+      ],
+      [
+        120,
+        1,
+        "Dilute with 80g, swirl"
+      ],
+      [
+        210,
+        1,
+        "Rest, done"
+      ]
+    ],
+    "note": "Rinsed paper filter, Third Wave Water Formula 4 used. 140g in the brew, 80g to dilute.",
+    "url": "https://aeropress.com/blogs/w-a-c-aeropress-recipes/3rd-brandon-smith-south-africa-2021",
+    "beanHint": null,
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "id": "s-counterculture-espresso",
+    "method": "espresso",
+    "name": "Counter Culture 1:2 Espresso",
+    "by": "Counter Culture Coffee",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 2,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        30,
+        1,
+        "Stop at 36g"
+      ]
+    ],
+    "note": "Target 25-35s. Sour: grind finer or extend ratio up to 1:2.5. Bitter: grind coarser or go toward 1:1.5. Temp not stated by source.",
+    "url": "https://counterculturecoffee.com/pages/quick-easy-espresso",
+    "beanHint": null,
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "id": "s-coffeeroastco-dialin",
+    "method": "espresso",
+    "name": "Coffee Roast Co 1:2 Baseline",
+    "by": "Coffee Roast Co",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 2,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot, first drips by 7-10s"
+      ],
+      [
+        30,
+        1,
+        "Stop at 36g"
+      ]
+    ],
+    "note": "Medium roast baseline, 27-32s. Dark roast 89-91C, light roast 94-96C with 4-6s pre-infusion.",
+    "url": "https://coffeeroastco.com/blogs/coffee-roast-co-blog/how-to-dial-in-espresso-2026",
+    "beanHint": "medium roast",
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "id": "s-lacabra-v60",
+    "method": "v60",
+    "name": "La Cabra V60",
+    "by": "La Cabra",
+    "src": "scrubbed",
+    "dose": 15,
+    "ratio": 16.67,
+    "temp": 96,
+    "steps": [
+      [
+        0,
+        0.24,
+        "Bloom with 60g"
+      ],
+      [
+        45,
+        0.62,
+        "Pour to 155g"
+      ],
+      [
+        90,
+        1,
+        "Pour to 250g"
+      ],
+      [
+        180,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Medium-fine grind, rinse the filter first. About 3 minutes total. Uses soft purified water (30-50 ppm).",
+    "url": "https://us.lacabra.com/pages/v60-brew-guide",
+    "beanHint": null,
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "id": "s-fukahori-switch",
+    "method": "switch",
+    "name": "Easy Switch (Emi Fukahori)",
+    "by": "Emi Fukahori via European Coffee Trip",
+    "src": "scrubbed",
+    "dose": 14,
+    "ratio": 14.29,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        0.25,
+        "Valve closed. Pour 50g bloom"
+      ],
+      [
+        30,
+        0.25,
+        "Open valve"
+      ],
+      [
+        30,
+        1,
+        "Pour 150g in one continuous pour to center"
+      ],
+      [
+        70,
+        1,
+        "Pour finished"
+      ],
+      [
+        140,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Written for Comandante at 25 clicks. Single continuous centered pour after the bloom.",
+    "url": "https://europeancoffeetrip.com/easy-hario-switch-recipe-emi-fukahor/",
+    "beanHint": null,
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "id": "s-partners-switch",
+    "method": "switch",
+    "name": "Partners Switch",
+    "by": "Partners Coffee",
+    "src": "scrubbed",
+    "dose": 15,
+    "ratio": 16.0,
+    "temp": 96,
+    "steps": [
+      [
+        0,
+        0.125,
+        "Valve open. Pour 30g bloom"
+      ],
+      [
+        40,
+        0.583,
+        "Pour to 140g in small circles"
+      ],
+      [
+        75,
+        1,
+        "Close valve. Pour to 240g"
+      ],
+      [
+        150,
+        1,
+        "Open valve, drain"
+      ],
+      [
+        240,
+        1,
+        "Done"
+      ]
+    ],
+    "note": "Medium-fine grind. Source gives 195-205F; 96C is the midpoint-ish pick. Source timings are slightly inconsistent, so treat as a starting point.",
+    "url": "https://help.partnerscoffee.com/en-US/hario-switch-413861",
+    "beanHint": null,
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "id": "s-sample-switch",
+    "method": "switch",
+    "name": "Sample Coffee Switch",
+    "by": "Sample Coffee",
+    "src": "scrubbed",
+    "dose": 15,
+    "ratio": 16.67,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        0.6,
+        "Valve open. Pour 150g bloom, stir gently"
+      ],
+      [
+        60,
+        1,
+        "Close valve. Pour 100g, steep"
+      ],
+      [
+        120,
+        1,
+        "Open valve, drain"
+      ],
+      [
+        300,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Source gives just-off-boil water and no grind size, so 93C is a default. Drawdown takes about 3 to 3.5 minutes.",
+    "url": "https://samplecoffee.com.au/brewguides/hario-switch",
+    "beanHint": null,
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "id": "s-ryohji-hope-aeropress",
+    "method": "aeropress",
+    "name": "Ryohji Hope Inverted",
+    "by": "Ryohji Hope",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 10.0,
+    "temp": 80,
+    "steps": [
+      [
+        0,
+        0.833,
+        "Inverted. Pour 150g of 80C water by 0:15, stir"
+      ],
+      [
+        60,
+        0.833,
+        "Cap, flip onto cup"
+      ],
+      [
+        75,
+        0.833,
+        "Press until the hiss"
+      ],
+      [
+        95,
+        1,
+        "Add 30g of 80C water to the cup, stir"
+      ]
+    ],
+    "note": "Medium grind, about 25 clicks on a Comandante. Three rinsed paper filters. Low temp, bypass at the end.",
+    "url": "https://cdn.shopify.com/s/files/1/1097/5586/files/Ryohji_Hope_-_AeroPress_Recipe.pdf",
+    "beanHint": null,
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "id": "s-perc-espresso",
+    "method": "espresso",
+    "name": "Perc 1:2 Espresso",
+    "by": "Perc Coffee",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 2.0,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        30,
+        1,
+        "Stop at about 30s"
+      ]
+    ],
+    "note": "Source says to grind super-fine. Temperature not stated, so 93 default.",
+    "url": "https://perccoffee.com/pages/espresso",
+    "beanHint": null,
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "id": "s-sightglass-espresso",
+    "method": "espresso",
+    "name": "Sightglass Starting Shot",
+    "by": "Sightglass Coffee",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 2.0,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        29,
+        1,
+        "Stop between 27 and 31s"
+      ]
+    ],
+    "note": "Bitter: coarsen or pull shorter. Sour: grind finer or pull longer. Rest beans at least 4 days. Source warns water above 202F turns bitter.",
+    "url": "https://sightglasscoffee.com/blogs/blog/the-sightglass-espresso-guide-dialing-in-by-taste",
+    "beanHint": null,
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "id": "s-clive-espresso-1-1.5",
+    "method": "espresso",
+    "name": "Clive 20g to 30g",
+    "by": "Clive Coffee",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 1.5,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        28,
+        1,
+        "Stop at about 28s, 30g out"
+      ]
+    ],
+    "note": "Short 1:1.5 shot in 25 to 30s. Grind finer to slow and extract more, coarser to speed up. Source gives no temperature, 93 assumed.",
+    "url": "https://clivecoffee.com/blogs/learn/the-perfect-espresso-recipe",
+    "beanHint": null,
+    "fetchedAt": "2026-12-08"
+  },
+  {
+    "id": "s-3fe-espresso",
+    "method": "espresso",
+    "name": "3FE Espresso 1:2",
+    "by": "3FE Coffee",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 2,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        28,
+        1,
+        "Stop at 36g (25 to 30s)"
+      ]
+    ],
+    "note": "Fine grind; adjust if the shot runs outside 25 to 30 seconds.",
+    "url": "https://3fe.com/brew-guides/espresso",
+    "beanHint": null,
+    "fetchedAt": "2026-12-07"
+  },
+  {
+    "id": "s-wac2023-tay",
+    "method": "aeropress",
+    "name": "Tay Wipvasutt double brew (WAC 2023)",
+    "by": "Tay Wipvasutt / AeroPress",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 8.56,
+    "temp": 89,
+    "steps": [
+      [
+        0,
+        0.36,
+        "16 g coffee, pour 55 g hot water, stir 5s"
+      ],
+      [
+        30,
+        0.36,
+        "Plunger in, press 10s (about 35 g yield)"
+      ],
+      [
+        65,
+        0.68,
+        "Add 2 g coffee, 50 g hot water, add first yield, stir"
+      ],
+      [
+        130,
+        0.68,
+        "Press 10s (about 80-85 g yield)"
+      ],
+      [
+        150,
+        1,
+        "Dilute to 154 g total with room-temp then hot water"
+      ]
+    ],
+    "note": "Two-stage brew with 3 filters. Page describes it as sweet, juicy and silky. Timings are approximate clock marks from the page.",
+    "url": "https://aeropress.com/blogs/w-a-c-aeropress-recipes/1st-tay-wipvasutt-thailand-2023",
+    "beanHint": null,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "id": "s-prima-switch",
+    "method": "switch",
+    "name": "Prima Switch three-pour",
+    "by": "Prima Coffee",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 15,
+    "temp": 99,
+    "steps": [
+      [
+        0,
+        0.267,
+        "Closed. Pre-wet 80 g, swirl, bloom"
+      ],
+      [
+        45,
+        0.267,
+        "Open the Switch"
+      ],
+      [
+        50,
+        0.633,
+        "Pour slowly from high to 190 g"
+      ],
+      [
+        105,
+        1,
+        "Pour final 110 g, give a spin"
+      ],
+      [
+        225,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Medium grind, V60 02 filter, hot water (about 211F). Drains by roughly 3:45.",
+    "url": "https://prima-coffee.com/blog/hario-switch-brewing-guide",
+    "beanHint": null,
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "id": "s-clive-espresso",
+    "method": "espresso",
+    "name": "Clive baseline 1:1.5",
+    "by": "Clive Coffee",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 1.5,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        30,
+        1,
+        "Stop at about 30 g out"
+      ]
+    ],
+    "note": "20 g in, 30 g out, 25 to 35s. Grind finer to slow, coarser to speed up. Slightly longer shots for lighter roasts. Source gives no temperature.",
+    "url": "https://clivecoffee.com/blogs/learn/how-to-make-great-espresso",
+    "beanHint": "Lighter roasts suit slightly longer shots",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "id": "s-kasuya-hybrid-switch",
+    "method": "switch",
+    "name": "Kasuya hybrid Switch",
+    "by": "Tetsu Kasuya (via Honest Coffee Guide)",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 14,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        0.2143,
+        "Bloom 60g"
+      ],
+      [
+        45,
+        0.4286,
+        "Spiral pour to 120g"
+      ],
+      [
+        75,
+        1,
+        "Cool kettle to 70C, close switch, pour to 280g"
+      ],
+      [
+        95,
+        1,
+        "Hold 10s, open switch to drain"
+      ]
+    ],
+    "note": "Medium-fine grind, medium roast. Bloom wait and exact times are not given by the source, so timings are approximate. Total about 3:05. Add a splash of hot water if too strong.",
+    "url": "https://honestcoffeeguide.com/brew-recipes/tetsu-kasuya-hybrid-method/",
+    "beanHint": "medium roast",
+    "fetchedAt": "2026-12-05"
+  },
+  {
+    "id": "s-3fe-espresso",
+    "method": "espresso",
+    "name": "3FE espresso 18 to 36",
+    "by": "3FE",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 2,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        0,
+        "Start shot"
+      ],
+      [
+        28,
+        1,
+        "Stop at 36g"
+      ]
+    ],
+    "note": "Finely ground, aim for 25-30s. Adjust grind if the shot runs outside that window. Classic starting point for the Profitec Move.",
+    "url": "https://3fe.com/pages/espresso-brew-guide",
+    "beanHint": null,
+    "fetchedAt": "2026-12-05"
+  },
+  {
+    "id": "s-kaldis-switch",
+    "method": "switch",
+    "name": "Switch Pour Over (closed bloom, then release)",
+    "by": "Kaldi's Coffee",
+    "src": "scrubbed",
+    "dose": 16,
+    "ratio": 16,
+    "temp": 98,
+    "steps": [
+      [
+        0,
+        0.1875,
+        "Valve closed. Bloom 48g, swirl"
+      ],
+      [
+        90,
+        1,
+        "Unlock. Pour ~75g fast, then gently to 256g"
+      ],
+      [
+        210,
+        1,
+        "Drawdown done (about 3:00-4:00)"
+      ]
+    ],
+    "note": "Medium-fine. Water 96-100C for light to medium roasts, lower (about 91-93C) for dark. Grind finer if flow is too fast, coarser if it stalls.",
+    "url": "https://kaldiscoffee.com/blogs/recipes/hario-switch-pour-over-coffee-recipe",
+    "beanHint": "Light to medium roast",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "id": "s-beanbox-espresso-dialin",
+    "method": "espresso",
+    "name": "Medium Roast 1:2 Dial-In Baseline",
+    "by": "Bean Box",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 2,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        28,
+        1,
+        "Stop at 25-30s"
+      ]
+    ],
+    "note": "18g to 36g. Under 20s go finer, over 35s go coarser. Sour: finer one notch; bitter: coarser. Light roasts: 95-96C and 1:2.5-1:3; dark: 90-92C and 1:1.5-1:2.",
+    "url": "https://beanbox.com/blog/dial-in-espresso",
+    "beanHint": "Medium roast, 5-10 days off roast",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "id": "s-wac2025-nemopop",
+    "method": "aeropress",
+    "name": "Nemo Pop (WAC 2025 winner)",
+    "by": "Constance Romero / AeroPress",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 9.44,
+    "temp": 84,
+    "steps": [
+      [
+        0,
+        0.59,
+        "Pour 100g at 84C onto grounds (70g of 50C bypass water already in server)"
+      ],
+      [
+        25,
+        0.59,
+        "Stir NSNS-WEWE"
+      ],
+      [
+        50,
+        0.59,
+        "Gentle press, about 20s"
+      ],
+      [
+        70,
+        1,
+        "Serve (bypass water already in server)"
+      ]
+    ],
+    "note": "Concentrate style. Source used Comandante at 31 clicks with sifted grounds, slow grind, low-ppm water. Flow control cap with two filters.",
+    "url": "https://aeropress.com/blogs/w-a-c-aeropress-recipes/1st-nemo-pop-australia-2025",
+    "beanHint": "Light roast, competition style",
+    "fetchedAt": "2026-12-03"
+  },
+  {
+    "id": "s-wac2022-jibbi",
+    "method": "aeropress",
+    "name": "Jibbi Little 2022",
+    "by": "Jibbi Little / AeroPress",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 8.33,
+    "temp": 92,
+    "steps": [
+      [
+        0,
+        0.63,
+        "Pour 94g, stir gently 12 times (20g cold water already in server)"
+      ],
+      [
+        80,
+        0.63,
+        "Cap on plunger"
+      ],
+      [
+        90,
+        0.63,
+        "Press gently"
+      ],
+      [
+        120,
+        1,
+        "Top up with about 90C water to 150g total"
+      ]
+    ],
+    "note": "Very coarse then fine two-stage grind, fines sifted out (source used a Kinu at 4). Aim for TDS about 1.3 to 1.35.",
+    "url": "https://aeropress.com/blogs/aeropress-recipes/wac-2022-champion-jibbi-little",
+    "beanHint": "Light roast, competition style",
+    "fetchedAt": "2026-12-03"
+  },
+  {
+    "id": "s-outpost-kasuya-devil",
+    "method": "switch",
+    "name": "Kasuya Devil's Recipe",
+    "by": "Tetsu Kasuya / Outpost Coffee",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 14,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        0.214,
+        "Valve open. Pour 60g, drain"
+      ],
+      [
+        30,
+        0.429,
+        "Pour 60g, drain"
+      ],
+      [
+        75,
+        1,
+        "Close valve, add 160g at 70C, steep 30s"
+      ],
+      [
+        105,
+        1,
+        "Open valve, drain"
+      ],
+      [
+        180,
+        1,
+        "Done"
+      ]
+    ],
+    "note": "Slightly finer than usual pour-over grind. Adjust grind so the whole brew takes about 3:00. First pours at 90-95C, immersion water cooled to 70C.",
+    "url": "https://outpostcoffee.com/blogs/brew-at-home/tetsu-kasuyas-hario-switch-recipe-for-perfect-coffee",
+    "beanHint": "Light to medium roast, fruity coffees",
+    "fetchedAt": "2026-12-03"
+  },
+  {
+    "id": "s-basicbarista-v60-2026",
+    "method": "v60",
+    "name": "Basic V60 (2026 update)",
+    "by": "The Basic Barista",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 15,
+    "temp": 98,
+    "steps": [
+      [
+        0,
+        0.167,
+        "Bloom 50g"
+      ],
+      [
+        40,
+        0.333,
+        "Pour to 100g"
+      ],
+      [
+        60,
+        0.5,
+        "Pour to 150g"
+      ],
+      [
+        80,
+        0.75,
+        "Pour to 225g"
+      ],
+      [
+        100,
+        1,
+        "Final pour to 300g"
+      ],
+      [
+        150,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Fine grind, finer than classic V60 and close to table salt. Source uses a Drip Assist. Total time 2:00 to 2:30.",
+    "url": "https://thebasicbarista.com/blogs/recipes/basic-hario-v60-recipe-updated-for-2026",
+    "beanHint": "Light roast",
+    "fetchedAt": "2026-12-03"
+  },
+  {
+    "id": "s-poursteady-v60",
+    "method": "v60",
+    "name": "Poursteady Favorite V60",
+    "by": "Poursteady",
+    "src": "scrubbed",
+    "dose": 21,
+    "ratio": 14.29,
+    "temp": 96,
+    "steps": [
+      [
+        0,
+        0.167,
+        "Bloom 50g"
+      ],
+      [
+        40,
+        0.5,
+        "Pour to 150g"
+      ],
+      [
+        75,
+        0.833,
+        "Pour to 250g"
+      ],
+      [
+        105,
+        1,
+        "Final pour to 300g"
+      ],
+      [
+        180,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Medium-fine, sand-like. Best 10-14 days off roast. All water in by 2:00, drawdown 2:30 to 3:30. Rinse filter first.",
+    "url": "https://poursteady.com/education/our-favorite-v60-recipe/",
+    "beanHint": "Medium roast, 10-14 days rested",
+    "fetchedAt": "2026-12-03"
+  },
+  {
+    "id": "s-beanbox-forgiving-v60",
+    "method": "v60",
+    "name": "Forgiving Daily V60",
+    "by": "Bean Box",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 16,
+    "temp": 94,
+    "steps": [
+      [
+        0,
+        0.125,
+        "Bloom 40g, wait 30-45s"
+      ],
+      [
+        45,
+        1,
+        "Pour the rest in 2-3 short pours"
+      ],
+      [
+        180,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Medium-fine like table salt. Boil then wait 30s before pouring. Target 3:00-3:30, anywhere 2:30-4:30 is fine. Source does not give exact pour split.",
+    "url": "https://beanbox.com/blog/forgiving-v60-recipe",
+    "beanHint": "Any roast",
+    "fetchedAt": "2026-12-03"
+  },
+  {
+    "id": "s-methodical-house-espresso",
+    "method": "espresso",
+    "name": "Methodical House 1:2",
+    "by": "Methodical Coffee",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 2,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        32,
+        1,
+        "Stop at 36g out"
+      ]
+    ],
+    "note": "Grind fine but not extra fine, like ground cinnamon. If it hits yield well under 32s go finer, well over go coarser. Source gives no temperature (default 93).",
+    "url": "https://methodicalcoffee.com/blogs/brew-guides/how-to-pull-a-shot-of-espresso",
+    "beanHint": "Milk drinks, medium roast",
+    "fetchedAt": "2026-12-03"
+  },
+  {
+    "id": "s-drinktrade-dial-in-espresso",
+    "method": "espresso",
+    "name": "Trade Dial-In Shot",
+    "by": "Trade Coffee",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 2,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot, first drops at 4-5s"
+      ],
+      [
+        30,
+        1,
+        "Stop around 36g out"
+      ]
+    ],
+    "note": "Window is 30-40g yield in 25-35s. Under 25s or sour: finer. Over 35s or bitter: coarser. One change at a time. Source gives no temperature (default 93).",
+    "url": "https://www.drinktrade.com/blogs/education/dial-in-espresso-recipe",
+    "beanHint": "Any roast",
+    "fetchedAt": "2026-12-03"
+  }
 ]
