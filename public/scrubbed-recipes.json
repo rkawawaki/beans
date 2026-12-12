@@ -1,5 +1,31 @@
 [
   {
+    "id": "s-clive-espresso-baseline",
+    "method": "espresso",
+    "name": "1:2 Baseline Shot",
+    "by": "Clive Coffee",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 2,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        28,
+        1,
+        "Stop at 36g out"
+      ]
+    ],
+    "note": "Baseline 18g in, 36g out, 25-30s. Go 1:2.5 to 1:3 for light roasts, 1:1.5 to 1:1.8 for dark. Page gives no temperature.",
+    "url": "https://clivecoffee.com/blogs/learn/espresso-extraction-time-ratio-a-complete-guide-clive-coffee",
+    "beanHint": "light roasts run longer ratios",
+    "fetchedAt": "2026-12-12"
+  },
+  {
     "id": "s-lacolombe-pourover",
     "method": "v60",
     "name": "La Colombe V60",
