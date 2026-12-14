@@ -1,5 +1,31 @@
 [
  {
+  "id": "s-chb-light-espresso",
+  "method": "espresso",
+  "name": "Light roast espresso 1:2.5",
+  "by": "Complete Home Barista",
+  "src": "scrubbed",
+  "dose": 18,
+  "ratio": 2.5,
+  "temp": 94,
+  "steps": [
+   [
+    0,
+    1,
+    "Start shot"
+   ],
+   [
+    30,
+    1,
+    "Stop at about 28 to 32s"
+   ]
+  ],
+  "note": "Start 2 to 3 steps coarser than a medium-roast baseline, then adjust in small steps. Target 45 to 50g out. WDT and a level tamp; source mentions no preinfusion.",
+  "url": "https://completehomebarista.com/guides/dial-in-light-roast-espresso/",
+  "beanHint": "Light roast espresso",
+  "fetchedAt": "2026-12-14"
+ },
+ {
   "id": "s-hcg-peng-wbc25",
   "method": "v60",
   "name": "Peng 2025 WBC Melodrip V60",
