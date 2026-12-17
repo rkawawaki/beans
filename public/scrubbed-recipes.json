@@ -1,5 +1,139 @@
 [
  {
+  "id": "s-coffeechronicler-switch",
+  "method": "switch",
+  "name": "Switch 2-pour, open then closed",
+  "by": "The Coffee Chronicler",
+  "src": "scrubbed",
+  "dose": 20,
+  "ratio": 16,
+  "temp": 93,
+  "steps": [
+   [
+    0,
+    0.5,
+    "Valve open. Pour half the water"
+   ],
+   [
+    45,
+    1,
+    "Close valve, pour the rest"
+   ],
+   [
+    120,
+    1,
+    "Open valve, drain"
+   ],
+   [
+    180,
+    1,
+    "Done"
+   ]
+  ],
+  "note": "Use 1:15 with less consistent grinders, 1:16 to 1:17 with better ones. Sweeter variant closes the valve at 0:25. Scale the close and open times up for bigger doses. Temperature not stated by source, 93 assumed.",
+  "url": "https://coffeechronicler.com/hario-switch/",
+  "beanHint": "Naturals run a bit longer",
+  "fetchedAt": "2026-12-17"
+ },
+ {
+  "id": "s-jeangalea-switch",
+  "method": "switch",
+  "name": "Switch medium roast 21g",
+  "by": "Jean Galea",
+  "src": "scrubbed",
+  "dose": 21,
+  "ratio": 15.2,
+  "temp": 93,
+  "steps": [
+   [
+    0,
+    0.5,
+    "Valve open. Pour 160g in spirals"
+   ],
+   [
+    45,
+    1,
+    "Close valve, pour remaining 160g"
+   ],
+   [
+    120,
+    1,
+    "Open valve, drain"
+   ],
+   [
+    165,
+    1,
+    "Done"
+   ]
+  ],
+  "note": "Medium-fine. Lightly mist beans before grinding. Light roast: 20g, 1:16, a notch finer, 96C. Dark roast: coarser, 88 to 90C. Drawdown should take 30 to 60s.",
+  "url": "https://jeangalea.com/hario-switch/",
+  "beanHint": "Medium roast; light and dark variants noted",
+  "fetchedAt": "2026-12-17"
+ },
+ {
+  "id": "s-kurasu-switch-iced",
+  "method": "switch",
+  "name": "Switch iced coffee, flash chill",
+  "by": "Kurasu",
+  "src": "scrubbed",
+  "dose": 15,
+  "ratio": 9.3,
+  "temp": 95,
+  "steps": [
+   [
+    0,
+    0.29,
+    "Valve closed. Pour 40g, wait"
+   ],
+   [
+    40,
+    1,
+    "Pour remaining 100g, open valve"
+   ],
+   [
+    105,
+    1,
+    "Drain done, add 150g ice and stir"
+   ]
+  ],
+  "note": "Medium grind. Use 20g coffee for older beans. Hot water 140g plus about 150g ice in the server. Ratio shown is hot water only.",
+  "url": "https://kurasu.kyoto/blogs/recipe/new-hario-v60-switch-iced-coffee-recipe",
+  "beanHint": "Iced coffee; older beans",
+  "fetchedAt": "2026-12-17"
+ },
+ {
+  "id": "s-aeropress-benja-2019",
+  "method": "aeropress",
+  "name": "WAC 2019 2nd place, Benja Khemacheva",
+  "by": "World AeroPress Championship",
+  "src": "scrubbed",
+  "dose": 35,
+  "ratio": 6,
+  "temp": 94,
+  "steps": [
+   [
+    0,
+    0.48,
+    "Inverted. Pour 100g on grounds, stir 15s, wiggle 10s"
+   ],
+   [
+    75,
+    0.48,
+    "Flip and press for 30s into server"
+   ],
+   [
+    105,
+    1,
+    "Done. Server holds 110g of water to dilute"
+   ]
+  ],
+  "note": "Concentrate recipe: 35g coffee at grind 8 of 10 on a coarseness scale, 100g in the chamber and 110g of hot water in the server. Rinse a paper and a metal filter together.",
+  "url": "https://aeropress.com/blogs/w-a-c-aeropress-recipes/2nd-benja-khemacheva-thailand-2019",
+  "beanHint": null,
+  "fetchedAt": "2026-12-17"
+ },
+ {
   "id": "s-chb-light-espresso",
   "method": "espresso",
   "name": "Light roast espresso 1:2.5",
