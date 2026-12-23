@@ -1,5 +1,134 @@
 [
   {
+    "id": "s-c4-switch-washed-heavy",
+    "method": "switch",
+    "name": "Switch, washed (heavy)",
+    "by": "C4 Coffee",
+    "src": "scrubbed",
+    "dose": 18.7,
+    "ratio": 16.04,
+    "temp": 96,
+    "steps": [
+      [
+        0,
+        0.2,
+        "Valve closed, bloom 60g, swirl"
+      ],
+      [
+        30,
+        1,
+        "Pour to 300g"
+      ],
+      [
+        150,
+        1,
+        "Stir, open valve, drain"
+      ]
+    ],
+    "note": "Conical filter, grind listed as 680 micron. Steep 2 min after the pour, then stir and open. Bloom timing not stated; step times are approximate.",
+    "url": "https://c4coffee.co/blogs/recipes/hario-switch-washed-heavy",
+    "beanHint": "washed coffees",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "id": "s-c4-switch-washed-delicate",
+    "method": "switch",
+    "name": "Switch, washed (delicate)",
+    "by": "C4 Coffee",
+    "src": "scrubbed",
+    "dose": 17.65,
+    "ratio": 17.0,
+    "temp": 96,
+    "steps": [
+      [
+        0,
+        0.2,
+        "Valve closed, bloom 60g, swirl"
+      ],
+      [
+        30,
+        1,
+        "Pour to 300g"
+      ],
+      [
+        150,
+        1,
+        "Stir, open valve, drain"
+      ]
+    ],
+    "note": "Lighter dose than the heavy version for a more delicate cup. Grind listed as 680 micron, 2 min steep, then stir and open. Bloom timing not stated; step times are approximate.",
+    "url": "https://c4coffee.co/blogs/recipes/hario-switch-washed-delicate",
+    "beanHint": "washed coffees",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "id": "s-equator-v60",
+    "method": "v60",
+    "name": "Equator V60 4-pour",
+    "by": "Equator Coffees",
+    "src": "scrubbed",
+    "dose": 24,
+    "ratio": 15,
+    "temp": 96,
+    "steps": [
+      [
+        0,
+        0.167,
+        "Bloom 60g"
+      ],
+      [
+        30,
+        0.444,
+        "Pour to 160g"
+      ],
+      [
+        60,
+        0.722,
+        "Pour to 260g"
+      ],
+      [
+        90,
+        1,
+        "Pour to 360g"
+      ],
+      [
+        210,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Medium-fine grind, toward the fine side of middle. Rinse filter first. Large 24g batch, about 3:30 total.",
+    "url": "https://www.equatorcoffees.com/blogs/guides/hario-v60",
+    "beanHint": null,
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "id": "s-lamarzocco-espresso-1-2",
+    "method": "espresso",
+    "name": "Classic 1:2 espresso",
+    "by": "La Marzocco Home",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 2,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        30,
+        1,
+        "Stop at 36g, 25-35s window"
+      ]
+    ],
+    "note": "18g in a 17g basket, 9 bar. If 36g arrives under 20s, grind finer.",
+    "url": "https://home.lamarzoccousa.com/?p=292458",
+    "beanHint": "medium roast blend",
+    "fetchedAt": "2026-12-23"
+  },
+  {
     "id": "s-hario-boen-switch",
     "method": "switch",
     "name": "Bøen Brewers Cup Switch",
