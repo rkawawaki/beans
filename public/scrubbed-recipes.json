@@ -1,1 +1,141 @@
-[]
+[
+ {
+  "id": "s-basicbarista-v60-2026",
+  "method": "v60",
+  "name": "Basic Barista V60 (2026 update)",
+  "by": "The Basic Barista",
+  "src": "scrubbed",
+  "dose": 20,
+  "ratio": 15,
+  "temp": 98,
+  "steps": [
+   [
+    0,
+    0.1667,
+    "Bloom 50g"
+   ],
+   [
+    40,
+    0.3333,
+    "Pour to 100g"
+   ],
+   [
+    60,
+    0.5,
+    "Pour to 150g"
+   ],
+   [
+    80,
+    0.75,
+    "Pour to 225g"
+   ],
+   [
+    100,
+    1,
+    "Final pour to 300g"
+   ],
+   [
+    150,
+    1,
+    "Drawdown done"
+   ]
+  ],
+  "note": "Fine grind, finer than typical V60, close to table salt. Total time about 2:00-2:30.",
+  "url": "https://thebasicbarista.com/blogs/recipes/basic-hario-v60-recipe-updated-for-2026",
+  "beanHint": null,
+  "fetchedAt": "2026-12-24"
+ },
+ {
+  "id": "s-aeropress-nemopop-2025",
+  "method": "aeropress",
+  "name": "Nemo Pop WAC 2025 Champion",
+  "by": "Nemo Pop (WAC 2025, Australia)",
+  "src": "scrubbed",
+  "dose": 18,
+  "ratio": 9.44,
+  "temp": 84,
+  "steps": [
+   [
+    0,
+    0.41,
+    "Pour 70g 50C bypass water into carafe"
+   ],
+   [
+    0,
+    1,
+    "Add 100g brewing water over grounds"
+   ],
+   [
+    25,
+    1,
+    "Stir"
+   ],
+   [
+    50,
+    1,
+    "Press gently about 20s"
+   ],
+   [
+    70,
+    1,
+    "Done"
+   ]
+  ],
+  "note": "Brewing water 100g at 84C plus 70g bypass at 50C in the carafe. Flow control cap, 2 micro-filters, sifted grounds. Source used Comandante 31 clicks; grind finer for the C40.",
+  "url": "https://aeropress.com/blogs/w-a-c-aeropress-recipes/1st-nemo-pop-australia-2025",
+  "beanHint": null,
+  "fetchedAt": "2026-12-24"
+ },
+ {
+  "id": "s-perc-espresso",
+  "method": "espresso",
+  "name": "Perc 18g in 36g out",
+  "by": "Perc Coffee",
+  "src": "scrubbed",
+  "dose": 18,
+  "ratio": 2,
+  "temp": 93,
+  "steps": [
+   [
+    0,
+    1,
+    "Start shot"
+   ],
+   [
+    30,
+    1,
+    "Stop at about 30s"
+   ]
+  ],
+  "note": "Very fine grind; aim for about 30s. Source gives no temperature, 93 used.",
+  "url": "https://perccoffee.com/pages/espresso",
+  "beanHint": null,
+  "fetchedAt": "2026-12-24"
+ },
+ {
+  "id": "s-3fe-espresso",
+  "method": "espresso",
+  "name": "3FE 18g in 36g out",
+  "by": "3FE",
+  "src": "scrubbed",
+  "dose": 18,
+  "ratio": 2,
+  "temp": 93,
+  "steps": [
+   [
+    0,
+    1,
+    "Start shot"
+   ],
+   [
+    28,
+    1,
+    "Stop between 25 and 30s"
+   ]
+  ],
+  "note": "Fine grind, 25 to 30 second shot.",
+  "url": "https://3fe.com/pages/espresso-brew-guide",
+  "beanHint": null,
+  "fetchedAt": "2026-12-24"
+ }
+]
