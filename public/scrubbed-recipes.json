@@ -1,5 +1,221 @@
 [
   {
+    "id": "s-kaffeemacher-v60",
+    "method": "v60",
+    "name": "Standard V60, 18g",
+    "by": "Benjamin Hohlmann / Kaffeemacher",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 16.67,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        0.2,
+        "Bloom to 60g, wait 30s"
+      ],
+      [
+        30,
+        0.433,
+        "Pour to 130g"
+      ],
+      [
+        50,
+        0.667,
+        "Pour to 200g"
+      ],
+      [
+        90,
+        1,
+        "Pour to 300g, swirl"
+      ],
+      [
+        150,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Grind like fine polenta; finer if it drains before 2:30, coarser if slower. Comandante C40 MK4 start about 20-25 clicks from zero.",
+    "url": "https://kaffeemacher.de/en/blogs/coffee-knowledge/hario-v60",
+    "beanHint": null,
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "id": "s-halfcadence-switch",
+    "method": "switch",
+    "name": "Switch single-pour immersion",
+    "by": "Andrew (halfcadence)",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 15,
+    "temp": 96,
+    "steps": [
+      [
+        0,
+        1,
+        "Valve closed, pour all 300g, stir 3-4 times"
+      ],
+      [
+        120,
+        1,
+        "Open valve, drain"
+      ],
+      [
+        180,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Grind between V60 and French press. Total about 2:45-3:15.",
+    "url": "https://halfcadence.github.io/recipes/r/hario-switch",
+    "beanHint": null,
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "id": "s-chb-espresso-2026",
+    "method": "espresso",
+    "name": "Starting espresso 1:2",
+    "by": "Complete Home Barista",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 2,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        28,
+        1,
+        "Stop at about 25-30s"
+      ]
+    ],
+    "note": "Start at medium grind; finer if under 20s, coarser if over 35s, 1-2 steps at a time. Source range 195-205F, 93C used.",
+    "url": "https://completehomebarista.com/guides/how-to-dial-in-espresso-shots-2026/",
+    "beanHint": null,
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "id": "s-homegrounds-winton",
+    "method": "v60",
+    "name": "Five-Pour",
+    "by": "Matt Winton (via Homegrounds)",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 15,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        0.2,
+        "Bloom to 60g"
+      ],
+      [
+        30,
+        0.4,
+        "Pour to 120g"
+      ],
+      [
+        70,
+        0.6,
+        "Pour to 180g"
+      ],
+      [
+        100,
+        0.8,
+        "Pour to 240g"
+      ],
+      [
+        135,
+        1,
+        "Pour to 300g"
+      ],
+      [
+        210,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Some step times read from a demo brew, approximate. Drain ends around 3:30.",
+    "url": "https://www.homegrounds.co/coffee-brew-timer/#winton",
+    "beanHint": null,
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "id": "s-homegrounds-zhang-switch",
+    "method": "switch",
+    "name": "Switch everyday",
+    "by": "Zhang (via Homegrounds)",
+    "src": "scrubbed",
+    "dose": 16,
+    "ratio": 15,
+    "temp": 92,
+    "steps": [
+      [
+        0,
+        0.208,
+        "Valve closed, pour 50g"
+      ],
+      [
+        40,
+        1,
+        "Pour to 240g"
+      ],
+      [
+        120,
+        1,
+        "Open valve, drain"
+      ],
+      [
+        220,
+        1,
+        "Done"
+      ]
+    ],
+    "note": "Total about 3:40.",
+    "url": "https://www.homegrounds.co/coffee-brew-timer/#zhang-everyday",
+    "beanHint": null,
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "id": "s-homegrounds-cheung-switch",
+    "method": "switch",
+    "name": "Switch easy",
+    "by": "Charity Cheung (via Homegrounds)",
+    "src": "scrubbed",
+    "dose": 14,
+    "ratio": 13.57,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        0.368,
+        "Valve closed, pour 70g"
+      ],
+      [
+        45,
+        1,
+        "Pour to 190g"
+      ],
+      [
+        150,
+        1,
+        "Open valve, drain"
+      ],
+      [
+        180,
+        1,
+        "Done"
+      ]
+    ],
+    "note": "Total about 3:00.",
+    "url": "https://www.homegrounds.co/coffee-brew-timer/#cheung-easy",
+    "beanHint": null,
+    "fetchedAt": "2026-12-25"
+  },
+  {
     "id": "s-c4-switch-washed-heavy",
     "method": "switch",
     "name": "Switch, washed (heavy)",
