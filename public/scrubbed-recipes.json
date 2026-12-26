@@ -1,5 +1,159 @@
 [
   {
+    "id": "s-noma-single-cup-v60",
+    "method": "v60",
+    "name": "Single-cup V60 (15g/250g)",
+    "by": "Carolyne Lane, Noma Projects",
+    "src": "scrubbed",
+    "dose": 15,
+    "ratio": 16.67,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        0.12,
+        "Bloom 30g, stir once"
+      ],
+      [
+        30,
+        0.6,
+        "Pour to 150g in three circles"
+      ],
+      [
+        90,
+        1,
+        "Pour to 250g, knock down sides"
+      ],
+      [
+        180,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Source gives no temperature (93 assumed) or grind; adjust grind to taste. Drawdown time is not stated, 3:00 is an estimate.",
+    "url": "https://nomaprojects.com/blogs/journal/single-cup-v60-recipe",
+    "beanHint": null,
+    "fetchedAt": "2026-12-26"
+  },
+  {
+    "id": "s-brotherofmine-v60",
+    "method": "v60",
+    "name": "Five-pour V60, medium roast",
+    "by": "Jos, Brother of Mine",
+    "src": "scrubbed",
+    "dose": 15,
+    "ratio": 16.67,
+    "temp": 94,
+    "steps": [
+      [
+        0,
+        0.2,
+        "Bloom 50g, swirl"
+      ],
+      [
+        45,
+        0.4,
+        "Pour to 100g"
+      ],
+      [
+        70,
+        0.6,
+        "Pour to 150g"
+      ],
+      [
+        95,
+        0.8,
+        "Pour to 200g"
+      ],
+      [
+        120,
+        1,
+        "Pour to 250g, swirl once"
+      ],
+      [
+        180,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Medium grind like sand, water 30s off the boil. For darker roasts the source uses 90-92C, coarser grind, bloom 50g then two pours, done about 2:30.",
+    "url": "https://brotherofmine.com.au/blogs/ground-level/v60-pour-over-at-home",
+    "beanHint": "Medium roast, chocolatey and sweet profile",
+    "fetchedAt": "2026-12-26"
+  },
+  {
+    "id": "s-aeroprecipe-simple-inverted",
+    "method": "aeropress",
+    "name": "Simple inverted",
+    "by": "Calvin Rey, AeroPrecipe",
+    "src": "scrubbed",
+    "dose": 15,
+    "ratio": 13.33,
+    "temp": 100,
+    "steps": [
+      [
+        0,
+        1,
+        "Inverted. Pour 200g, stir 3 times"
+      ],
+      [
+        60,
+        1,
+        "Stir 3 more, scrape plunger"
+      ],
+      [
+        75,
+        1,
+        "Flip onto cup, lift and drop to collapse channels"
+      ],
+      [
+        105,
+        1,
+        "Press slowly (about 30s). Done"
+      ]
+    ],
+    "note": "Paper filter, grind just finer than a small V60 (fine). Works for anything but dark roast. Total about 1:45 per the source.",
+    "url": "https://aeroprecipe.com/recipes/simple-inverted",
+    "beanHint": "Light to medium roast",
+    "fetchedAt": "2026-12-26"
+  },
+  {
+    "id": "s-honestcoffee-blue-bottle-aeropress",
+    "method": "aeropress",
+    "name": "Blue Bottle inverted AeroPress",
+    "by": "Blue Bottle Coffee (via Honest Coffee Guide)",
+    "src": "scrubbed",
+    "dose": 15,
+    "ratio": 13.33,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        0.15,
+        "Inverted. Pour 30g, stir 3-4 times, bloom"
+      ],
+      [
+        30,
+        1,
+        "Pour to 200g"
+      ],
+      [
+        130,
+        1,
+        "Flip and press gently (about 30s)"
+      ],
+      [
+        160,
+        1,
+        "Done"
+      ]
+    ],
+    "note": "Medium-fine grind, light roast. Source gives total time 2:40 and only the press duration; bloom and steep timings are approximate.",
+    "url": "https://honestcoffeeguide.com/brew-recipes/blue-bottle-inverted-aeropress/",
+    "beanHint": "Light roast",
+    "fetchedAt": "2026-12-26"
+  },
+  {
     "id": "s-kaffeemacher-v60",
     "method": "v60",
     "name": "Standard V60, 18g",
