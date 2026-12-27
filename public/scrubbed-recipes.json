@@ -1,5 +1,159 @@
 [
   {
+    "id": "s-wac-2026-derlin-roa",
+    "method": "aeropress",
+    "name": "WAC 2026 champion (upright, bypass)",
+    "by": "Derlin Roa, World AeroPress Championship 2026",
+    "src": "scrubbed",
+    "dose": 19,
+    "ratio": 9.47,
+    "temp": 90,
+    "steps": [
+      [
+        0,
+        0.333,
+        "Pour 60g over 15s, center outward"
+      ],
+      [
+        30,
+        0.667,
+        "Pour another 60g"
+      ],
+      [
+        90,
+        0.667,
+        "Gentle swirl"
+      ],
+      [
+        105,
+        0.667,
+        "Press gently for about 10s"
+      ],
+      [
+        115,
+        1,
+        "Add 60g of 70C bypass water, serve"
+      ]
+    ],
+    "note": "Upright with a Hario Drip Assist on top. Ratio counts the 60g bypass (120g brew water). Competition recipe used 56ppm water; expect to adjust grind.",
+    "url": "https://worldaeropresschampionship.com/pages/recipes",
+    "beanHint": null,
+    "fetchedAt": "2026-12-27"
+  },
+  {
+    "id": "s-bluetokai-brand-new-day",
+    "method": "switch",
+    "name": "Brand New Day Switch (20g/300g)",
+    "by": "Ankit Singh, Blue Tokai",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 15,
+    "temp": 95,
+    "steps": [
+      [
+        0,
+        0.2,
+        "Valve closed, bloom 60g"
+      ],
+      [
+        40,
+        0.5,
+        "Open valve, pour slowly to 150g"
+      ],
+      [
+        90,
+        0.77,
+        "Pour to 230g total, drain"
+      ],
+      [
+        150,
+        1,
+        "Close valve, pour final 70g, hold 15-20s"
+      ],
+      [
+        210,
+        1,
+        "Open valve, drain done"
+      ]
+    ],
+    "note": "Medium grind, total brew about 3:30. Times after the 40s bloom are estimated; the source gives only amounts.",
+    "url": "https://bluetokaicoffee.com/blogs/recipe-builder/brand-new-day-by-ankit-singh",
+    "beanHint": null,
+    "fetchedAt": "2026-12-27"
+  },
+  {
+    "id": "s-kaldis-switch-iced",
+    "method": "switch",
+    "name": "Iced Hybrid Switch (20g, flash chill)",
+    "by": "Kaldi's Coffee",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 10,
+    "temp": 97,
+    "steps": [
+      [
+        0,
+        0.25,
+        "Valve open, bloom 50g"
+      ],
+      [
+        45,
+        0.5,
+        "Add 50g, drain"
+      ],
+      [
+        90,
+        1,
+        "Lock valve, add 100g, stir gently"
+      ],
+      [
+        150,
+        1,
+        "Release valve, drain onto ice"
+      ],
+      [
+        210,
+        1,
+        "Swirl over ice, serve"
+      ]
+    ],
+    "note": "150g ice in the decanter dilutes to about 1:16. Medium-fine grind, a bit finer than V60. Water 205-210F (97C used).",
+    "url": "https://kaldiscoffee.com/blogs/recipes/how-to-make-iced-coffee-with-the-hario-switch",
+    "beanHint": "Bright, fruity coffees suit iced brewing",
+    "fetchedAt": "2026-12-27"
+  },
+  {
+    "id": "s-ecf-emi-fukahori-switch",
+    "method": "switch",
+    "name": "Easy Switch (14g/200g)",
+    "by": "Emi Fukahori",
+    "src": "scrubbed",
+    "dose": 14,
+    "ratio": 14.29,
+    "temp": 95,
+    "steps": [
+      [
+        0,
+        0.225,
+        "Valve closed, bloom 45g"
+      ],
+      [
+        35,
+        1,
+        "Open valve, pour to 200g in one center stream"
+      ],
+      [
+        70,
+        1,
+        "Quick swirl, let drain"
+      ]
+    ],
+    "note": "Medium-coarse grind (7.5 on Fellow Ode 2). Optionally close the valve just before the end to leave out the harsh last drips.",
+    "url": "https://europeancoffeetrip.com/easy-hario-switch-recipe-emi-fukahor/",
+    "beanHint": null,
+    "fetchedAt": "2026-12-27"
+  },
+  {
     "id": "s-noma-single-cup-v60",
     "method": "v60",
     "name": "Single-cup V60 (15g/250g)",
