@@ -1,5 +1,46 @@
 [
   {
+    "id": "s-lamose-hedrick-v60",
+    "method": "v60",
+    "name": "Hedrick-style V60 (20g/300g)",
+    "by": "Lance Hedrick via LAMOSE",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 15,
+    "temp": 95,
+    "steps": [
+      [
+        0,
+        0.133,
+        "Bloom 40g, stir 3-5x, swirl"
+      ],
+      [
+        45,
+        0.4,
+        "Spiral to 120g"
+      ],
+      [
+        75,
+        0.867,
+        "Spiral to 260g once drained to just above bed"
+      ],
+      [
+        120,
+        1,
+        "Center pour to 300g"
+      ],
+      [
+        135,
+        1,
+        "Drawdown, target 2:45-3:00 total"
+      ]
+    ],
+    "note": "Medium-fine grind like granulated sugar. Temp 95 for light roast, 93-94 medium, 91-93 dark. Beans 2-4 weeks off roast.",
+    "url": "https://secure.lamose.com/blogs/recipes/lance-hedricks-pour-over-masterclass-v60-technique",
+    "beanHint": "Light to medium roast specialty",
+    "fetchedAt": "2026-12-29"
+  },
+  {
     "id": "s-wac-2026-derlin-roa",
     "method": "aeropress",
     "name": "WAC 2026 champion (upright, bypass)",
