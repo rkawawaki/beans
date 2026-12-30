@@ -1,5 +1,222 @@
 [
   {
+    "id": "s-kaldi-v60-mullet",
+    "method": "v60",
+    "name": "V60 'Reverse Mullet'",
+    "by": "Kaldi's Coffee",
+    "src": "scrubbed",
+    "dose": 16,
+    "ratio": 16,
+    "temp": 98,
+    "steps": [
+      [
+        0,
+        0.16,
+        "Bloom 40g"
+      ],
+      [
+        45,
+        0.45,
+        "Pour to about 115g with agitation"
+      ],
+      [
+        165,
+        1,
+        "Gentle pour to 256g, drawdown (finish 2:45-3:30)"
+      ]
+    ],
+    "note": "Medium-fine grind. Rinse filter first. Source gives 96-100C, midpoint used; last pour has no stated time.",
+    "url": "https://kaldiscoffee.com/blogs/recipes/v60-coffee-brewer-guide-and-recipe",
+    "beanHint": null,
+    "fetchedAt": "2026-12-30"
+  },
+  {
+    "id": "s-chronicler-v60-showhorse",
+    "method": "v60",
+    "name": "Show Horse V60",
+    "by": "Coffee Chronicler",
+    "src": "scrubbed",
+    "dose": 15,
+    "ratio": 16,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        0.25,
+        "Bloom 60g"
+      ],
+      [
+        45,
+        0.5,
+        "Pour to 120g"
+      ],
+      [
+        90,
+        1,
+        "After it drains, pour last 120g slowly"
+      ]
+    ],
+    "note": "Medium grind, about 23-28 clicks on a Comandante C40. Final pour time not stated in source, 90s is an estimate.",
+    "url": "https://coffeechronicler.com/hario-v60-recipe-guide/",
+    "beanHint": null,
+    "fetchedAt": "2026-12-30"
+  },
+  {
+    "id": "s-fieldguides-switch-kasuya",
+    "method": "switch",
+    "name": "Switch Hybrid (Kasuya style)",
+    "by": "Field Guides",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 15,
+    "temp": 92,
+    "steps": [
+      [
+        0,
+        0.167,
+        "Valve closed. Bloom 50g"
+      ],
+      [
+        45,
+        1,
+        "Pour to 300g, immerse"
+      ],
+      [
+        105,
+        1,
+        "Open valve to drain"
+      ],
+      [
+        210,
+        1,
+        "Drained"
+      ]
+    ],
+    "note": "Medium to medium-fine grind. Source range 90-95C, midpoint used. Drawdown starts around 1:45.",
+    "url": "https://field-guides.vercel.app/pour-over/the-hario-switch-hybrid-method.html",
+    "beanHint": null,
+    "fetchedAt": "2026-12-30"
+  },
+  {
+    "id": "s-aeroprecipe-azmi-2024",
+    "method": "aeropress",
+    "name": "Malaysian Championship East Coast winner",
+    "by": "Azmi bin Ismun",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 14.2,
+    "temp": 82,
+    "steps": [
+      [
+        0,
+        1,
+        "Inverted. Pour 250g, stir until 0:35, cap on"
+      ],
+      [
+        65,
+        1,
+        "Flip"
+      ],
+      [
+        95,
+        1,
+        "Press before the hiss, bypass up to 255g"
+      ]
+    ],
+    "note": "Medium grind (about 550 micron), paper filter, low temperature 81-84C. Competition beans, origin not stated.",
+    "url": "https://aeroprecipe.com/recipes/2024-malaysian-aeropress-championship-east-coast-region-1st-place",
+    "beanHint": "Light roast, competition style",
+    "fetchedAt": "2026-12-30"
+  },
+  {
+    "id": "s-aeroprecipe-pereira-2023",
+    "method": "aeropress",
+    "name": "Portuguese Championship winner",
+    "by": "Manuel Pereira",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 10.9,
+    "temp": 92,
+    "steps": [
+      [
+        0,
+        0.49,
+        "Inverted. Pour 97g, stir 35 times"
+      ],
+      [
+        80,
+        0.49,
+        "Remove air, cap on"
+      ],
+      [
+        100,
+        0.49,
+        "Press, finish by 2:05 (about 67g out)"
+      ],
+      [
+        125,
+        1,
+        "Dilute with 100g water"
+      ]
+    ],
+    "note": "Concentrate then dilute. Grind 8.2 on a 1Zpresso K-Plus, finer than typical. Paper filter.",
+    "url": "https://aeroprecipe.com/recipes/2023-portuguese-aeropress-championship-winning-recipe",
+    "beanHint": "Washed Kenya",
+    "fetchedAt": "2026-12-30"
+  },
+  {
+    "id": "s-origin-espresso-1to2",
+    "method": "espresso",
+    "name": "Home Espresso 1:2",
+    "by": "Origin Coffee",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 2,
+    "temp": 94.5,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        28,
+        1,
+        "Stop between 28 and 32s"
+      ]
+    ],
+    "note": "Fine grind like icing sugar. Under 28s grind finer, over 32s grind coarser. Source range 93-96C.",
+    "url": "https://origincoffee.co.uk/blogs/journal/brewing-at-home-espresso",
+    "beanHint": null,
+    "fetchedAt": "2026-12-30"
+  },
+  {
+    "id": "s-blackoak-espresso",
+    "method": "espresso",
+    "name": "Black Oak Espresso Baseline",
+    "by": "Black Oak Coffee",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 2.4,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        25,
+        1,
+        "Stop within 20-30s, about 43g out"
+      ]
+    ],
+    "note": "Machine around 200F. Target balanced sweetness and acidity with medium viscosity; most dialed shots land in 20-30s.",
+    "url": "https://blackoakcoffee.freshdesk.com/support/solutions/articles/73000613613-what-parameters-do-you-use-for-espresso-",
+    "beanHint": null,
+    "fetchedAt": "2026-12-30"
+  },
+  {
     "id": "s-lamose-hedrick-v60",
     "method": "v60",
     "name": "Hedrick-style V60 (20g/300g)",
