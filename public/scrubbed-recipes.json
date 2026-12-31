@@ -1,5 +1,258 @@
 [
   {
+    "id": "s-lamill-v60",
+    "method": "v60",
+    "name": "LAMILL V60",
+    "by": "LAMILL Coffee",
+    "src": "scrubbed",
+    "dose": 23,
+    "ratio": 16.3,
+    "temp": 94,
+    "steps": [
+      [
+        0,
+        0.13,
+        "Bloom 45-50g"
+      ],
+      [
+        35,
+        0.41,
+        "Pour to 155g"
+      ],
+      [
+        75,
+        0.71,
+        "Pour to 265g"
+      ],
+      [
+        115,
+        1,
+        "Pour to 375g, drawdown done about 3:00"
+      ]
+    ],
+    "note": "Medium grind, like coarse sand. For dark roasts go coarser and use 87-90C.",
+    "url": "https://cdn.shopify.com/s/files/1/1507/4926/files/LAMILL_Brew_Guide_-_Hario_V60.pdf",
+    "beanHint": null,
+    "fetchedAt": "2026-12-31"
+  },
+  {
+    "id": "s-standout-double-bloom",
+    "method": "v60",
+    "name": "Double Bloom V60",
+    "by": "Oskar Garberg, Standout Coffee",
+    "src": "scrubbed",
+    "dose": 15,
+    "ratio": 16.7,
+    "temp": 96,
+    "steps": [
+      [
+        0,
+        0.2,
+        "Bloom 50g"
+      ],
+      [
+        30,
+        0.4,
+        "Second bloom, pour to 100g"
+      ],
+      [
+        60,
+        1,
+        "Slow circles to 250g, drawdown done about 2:45"
+      ]
+    ],
+    "note": "Medium-fine grind.",
+    "url": "https://cdn.shopify.com/s/files/1/0463/4361/8719/files/The_Double_Bloom.pdf",
+    "beanHint": null,
+    "fetchedAt": "2026-12-31"
+  },
+  {
+    "id": "s-pdg-switch-hoffmann",
+    "method": "switch",
+    "name": "Hoffmann Switch Steep",
+    "by": "James Hoffmann, via Perfect Daily Grind",
+    "src": "scrubbed",
+    "dose": 15,
+    "ratio": 16.7,
+    "temp": 95,
+    "steps": [
+      [
+        0,
+        1,
+        "Valve closed. Wet with 30-45g, swirl, pour to 250g"
+      ],
+      [
+        120,
+        1,
+        "Stir in both directions"
+      ],
+      [
+        135,
+        1,
+        "Open the switch and drain"
+      ]
+    ],
+    "note": "Medium grind. Adjust grind and temperature to the coffee.",
+    "url": "https://perfectdailygrind.com/2026/03/hybrid-coffee-brewers-making-comeback/",
+    "beanHint": null,
+    "fetchedAt": "2026-12-31"
+  },
+  {
+    "id": "s-pullpour-koji-switch",
+    "method": "switch",
+    "name": "Koji Margogype Switch",
+    "by": "Pull and Pour (Poorboy Coffee beans)",
+    "src": "scrubbed",
+    "dose": 15,
+    "ratio": 16,
+    "temp": 96,
+    "steps": [
+      [
+        0,
+        0.21,
+        "Valve open. Pour 50g"
+      ],
+      [
+        30,
+        0.42,
+        "Pour to 100g"
+      ],
+      [
+        75,
+        1,
+        "Close valve, pour to 240g with 88C water"
+      ],
+      [
+        120,
+        1,
+        "Open valve and drain, done by 3:30"
+      ]
+    ],
+    "note": "Medium-fine grind. Drop the water to 88C for the last pour.",
+    "url": "https://pullandpourcoffee.com/brew-guide/koji-margogype-poorboy-coffee",
+    "beanHint": "Colombia koji process Margogype",
+    "fetchedAt": "2026-12-31"
+  },
+  {
+    "id": "s-gota-maculotti-2026",
+    "method": "aeropress",
+    "name": "Italy 2026 Runner-Up",
+    "by": "Mattia Maculotti",
+    "src": "scrubbed",
+    "dose": 15,
+    "ratio": 11.5,
+    "temp": 86,
+    "steps": [
+      [
+        0,
+        0.67,
+        "Inverted. Pour 115g"
+      ],
+      [
+        10,
+        0.67,
+        "Stir gently 10 times, steep"
+      ],
+      [
+        135,
+        0.67,
+        "Cap and flip"
+      ],
+      [
+        140,
+        0.67,
+        "Press over 15s"
+      ],
+      [
+        155,
+        1,
+        "Add 57g bypass water to cup"
+      ]
+    ],
+    "note": "Medium-fine (19 clicks on a Timemore Chestnut G1). Pick out defective beans first.",
+    "url": "https://gota.cafe/en/recipes/aeropress/it-2026-maculotti",
+    "beanHint": "light or medium roast",
+    "fetchedAt": "2026-12-31"
+  },
+  {
+    "id": "s-collective-espresso",
+    "method": "espresso",
+    "name": "Coffee Collective Double",
+    "by": "The Coffee Collective",
+    "src": "scrubbed",
+    "dose": 19,
+    "ratio": 2,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        27,
+        1,
+        "Stop at 38g, about 27s"
+      ]
+    ],
+    "note": "Very fine grind, adjust until the shot hits the time. Scales to 18g in, 36g out.",
+    "url": "https://coffeecollective.dk/pages/brew-guide/espresso-brew-guide",
+    "beanHint": null,
+    "fetchedAt": "2026-12-31"
+  },
+  {
+    "id": "s-drop-espresso",
+    "method": "espresso",
+    "name": "Drop Coffee 1:2",
+    "by": "Drop Coffee",
+    "src": "scrubbed",
+    "dose": 18.5,
+    "ratio": 1.95,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        30,
+        1,
+        "Stop at 36g, 29-32s"
+      ]
+    ],
+    "note": "Source gives no temperature, 93C used.",
+    "url": "https://www.dropcoffee.com/blogs/news/42344129-espresso-guidelines",
+    "beanHint": null,
+    "fetchedAt": "2026-12-31"
+  },
+  {
+    "id": "s-brotherofmine-everyday",
+    "method": "espresso",
+    "name": "People Everyday Shot",
+    "by": "Brother of Mine",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 2,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        28,
+        1,
+        "Stop at 40g, 27-30s"
+      ]
+    ],
+    "note": "Made for milk drinks, 20g basket; for 18g aim 36g out. Use 7-30 days off roast.",
+    "url": "https://brotherofmine.com.au/blogs/ground-level/dial-in-espresso",
+    "beanHint": "medium roast, chocolate and vanilla",
+    "fetchedAt": "2026-12-31"
+  },
+  {
     "id": "s-kaldi-v60-mullet",
     "method": "v60",
     "name": "V60 'Reverse Mullet'",
