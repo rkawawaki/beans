@@ -1,5 +1,217 @@
 [
   {
+    "id": "s-stonecreek-v60",
+    "method": "v60",
+    "name": "Stone Creek V60",
+    "by": "Stone Creek Coffee",
+    "src": "scrubbed",
+    "dose": 24,
+    "ratio": 15,
+    "temp": 96,
+    "steps": [
+      [
+        0,
+        0.19,
+        "Bloom 70g and stir"
+      ],
+      [
+        30,
+        1,
+        "Small slow circles to 360g"
+      ],
+      [
+        180,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Medium-fine, like coarse sand.",
+    "url": "https://www.stonecreekcoffee.com/pages/brew-guides#v60",
+    "beanHint": null,
+    "fetchedAt": "2027-01-01"
+  },
+  {
+    "id": "s-stonecreek-ap",
+    "method": "aeropress",
+    "name": "Stone Creek AeroPress",
+    "by": "Stone Creek Coffee",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 10,
+    "temp": 96,
+    "steps": [
+      [
+        0,
+        0.3,
+        "Bloom 60g, stir gently"
+      ],
+      [
+        30,
+        1,
+        "Fill to 200g, stir, cap"
+      ],
+      [
+        90,
+        1,
+        "Flip onto mug, press 20-30s to the hiss"
+      ],
+      [
+        150,
+        1,
+        "Done"
+      ]
+    ],
+    "note": "Medium-fine, like table salt.",
+    "url": "https://www.stonecreekcoffee.com/pages/brew-guides#aeropress",
+    "beanHint": null,
+    "fetchedAt": "2027-01-01"
+  },
+  {
+    "id": "s-sample-v60",
+    "method": "v60",
+    "name": "Sample V60",
+    "by": "Sample Coffee",
+    "src": "scrubbed",
+    "dose": 15,
+    "ratio": 16.7,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        0.2,
+        "Bloom 50g and swirl"
+      ],
+      [
+        45,
+        1,
+        "Pour in circles to 250g, then swirl"
+      ],
+      [
+        210,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Grind so a one-cup brew finishes around 3:30 to 4:00. Source says just off the boil, no number.",
+    "url": "https://samplecoffee.com.au/brewguides/hario-v60",
+    "beanHint": null,
+    "fetchedAt": "2027-01-01"
+  },
+  {
+    "id": "s-sample-es-so",
+    "method": "espresso",
+    "name": "Single Origin Long 1:3",
+    "by": "Sample Coffee",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 3,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        26,
+        1,
+        "Stop at 60g, about 24-28s"
+      ]
+    ],
+    "note": "20g dose. Grind finer if short and sour, coarser if long and harsh.",
+    "url": "https://samplecoffee.com.au/brewguides/espresso-single-origin",
+    "beanHint": "single origin",
+    "fetchedAt": "2027-01-01"
+  },
+  {
+    "id": "s-vibrant-switch",
+    "method": "switch",
+    "name": "Long Steep Switch",
+    "by": "Vibrant Coffee Roasters",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 16.7,
+    "temp": 99,
+    "steps": [
+      [
+        0,
+        1,
+        "Valve closed. Pour 300g"
+      ],
+      [
+        480,
+        1,
+        "Open valve, swirl gently, drain"
+      ],
+      [
+        570,
+        1,
+        "Done"
+      ]
+    ],
+    "note": "Medium-fine, about 21 clicks on a Comandante C40 for light roasts. Use cooler water for darker roasts.",
+    "url": "https://vibrantcoffeeroasters.squarespace.com/switch",
+    "beanHint": "light roast",
+    "fetchedAt": "2027-01-01"
+  },
+  {
+    "id": "s-wac2019-1st",
+    "method": "aeropress",
+    "name": "2019 World AeroPress Champion",
+    "by": "2019 WAC winner, via AeroPrecipe",
+    "src": "scrubbed",
+    "dose": 30,
+    "ratio": 7.3,
+    "temp": 92,
+    "steps": [
+      [
+        0,
+        0.45,
+        "Inverted. Add 100g, stir 20 times, cap"
+      ],
+      [
+        40,
+        0.45,
+        "Flip and press quickly"
+      ],
+      [
+        75,
+        1,
+        "Add 120g water, cool to drink"
+      ]
+    ],
+    "note": "Coarse grind, paper filter. Concentrate diluted after pressing.",
+    "url": "https://aeroprecipe.com/recipes/2019-wac-1st-place",
+    "beanHint": "washed Pacas El Salvador",
+    "fetchedAt": "2027-01-01"
+  },
+  {
+    "id": "s-bluebottle-so",
+    "method": "espresso",
+    "name": "Single Origin 1:2",
+    "by": "Blue Bottle Coffee",
+    "src": "scrubbed",
+    "dose": 20,
+    "ratio": 2,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot"
+      ],
+      [
+        30,
+        1,
+        "Stop at 40g, about 28-32s"
+      ]
+    ],
+    "note": "20g dose, extra-fine grind. Preheat the machine 30 minutes.",
+    "url": "https://bluebottlecoffee.com/ca/eng/brew-guides/single-origin-espresso",
+    "beanHint": "single origin",
+    "fetchedAt": "2027-01-01"
+  },
+  {
     "id": "s-lamill-v60",
     "method": "v60",
     "name": "LAMILL V60",
