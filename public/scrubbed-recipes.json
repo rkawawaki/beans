@@ -1,5 +1,242 @@
 [
   {
+    "id": "s-vibrant-v60",
+    "method": "v60",
+    "name": "Vibrant Two-Pour V60",
+    "by": "Vibrant Coffee Roasters",
+    "src": "scrubbed",
+    "dose": 21,
+    "ratio": 17.8,
+    "temp": 99,
+    "steps": [
+      [
+        0,
+        0.17,
+        "Bloom 60-70g quickly"
+      ],
+      [
+        40,
+        0.57,
+        "Spiral pour to 215g by 1:10"
+      ],
+      [
+        105,
+        1,
+        "Pour to 374g, then swirl"
+      ],
+      [
+        180,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Medium-fine; Comandante starting point 24 clicks. Washed Ethiopians finish around 3:00-3:15, washed Central/South Americans a bit sooner.",
+    "url": "https://vibrantcoffeeroasters.squarespace.com/v60",
+    "beanHint": null,
+    "fetchedAt": "2027-01-02"
+  },
+  {
+    "id": "s-crema-v60",
+    "method": "v60",
+    "name": "Crema V60",
+    "by": "Crema Coffee",
+    "src": "scrubbed",
+    "dose": 15,
+    "ratio": 16.7,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        0.12,
+        "Bloom 30g, swirl"
+      ],
+      [
+        45,
+        0.6,
+        "Slow circles to 150g"
+      ],
+      [
+        75,
+        1,
+        "Pour faster to 250g"
+      ],
+      [
+        135,
+        1,
+        "Swirl, then two gentle stirs"
+      ],
+      [
+        210,
+        1,
+        "Drawdown done"
+      ]
+    ],
+    "note": "Fine, like wet sand. Suited to fruity and floral coffees. Source says water just off the boil.",
+    "url": "https://crema-coffee.com/pages/v60-brewing-guide",
+    "beanHint": "fruity, floral",
+    "fetchedAt": "2027-01-02"
+  },
+  {
+    "id": "s-hario-inaba-switch",
+    "method": "switch",
+    "name": "Inaba Two-Temperature Switch",
+    "by": "Kunie Inaba (Hario)",
+    "src": "scrubbed",
+    "dose": 13,
+    "ratio": 15.4,
+    "temp": 92,
+    "steps": [
+      [
+        0,
+        0.2,
+        "Closed: pour 40g"
+      ],
+      [
+        40,
+        0.5,
+        "Open, pour circles to 100g"
+      ],
+      [
+        80,
+        1,
+        "Close, pour to 200g at 75°C"
+      ],
+      [
+        140,
+        1,
+        "Open valve"
+      ],
+      [
+        150,
+        1,
+        "Remove dripper"
+      ]
+    ],
+    "note": "Medium grind. Drop the water to 75°C for the last pour.",
+    "url": "https://global.hario.com/MUSD%20Recipe%20%26%20Interview.pdf",
+    "beanHint": null,
+    "fetchedAt": "2027-01-02"
+  },
+  {
+    "id": "s-wac2026-3rd-carranza",
+    "method": "aeropress",
+    "name": "WAC 2026 3rd Place",
+    "by": "Douglas Carranza Hernández",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 9.7,
+    "temp": 88,
+    "steps": [
+      [
+        0,
+        1,
+        "75ml bypass in server, pour 100ml on coffee over 10s"
+      ],
+      [
+        35,
+        1,
+        "Stir gently at 0:35 and 0:40"
+      ],
+      [
+        55,
+        1,
+        "Press until about 1:05"
+      ],
+      [
+        65,
+        1,
+        "Decant and aerate"
+      ]
+    ],
+    "note": "Upright, two paper filters, Flow Control cap. Comandante Tigershark burrs with Red Clix, 43 clicks (not the same scale as Nitro Blade).",
+    "url": "https://worldaeropresschampionship.com/pages/recipes#2026-3rd",
+    "beanHint": "Gesha",
+    "fetchedAt": "2027-01-02"
+  },
+  {
+    "id": "s-kaffeemacher-ap-inverted",
+    "method": "aeropress",
+    "name": "Kaffeemacher Inverted",
+    "by": "Kaffeemacher",
+    "src": "scrubbed",
+    "dose": 15,
+    "ratio": 13.3,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Inverted: pour 200g, stir 3 times"
+      ],
+      [
+        90,
+        1,
+        "Flip and press 20-30s"
+      ],
+      [
+        120,
+        1,
+        "Done"
+      ]
+    ],
+    "note": "Medium-fine grind.",
+    "url": "https://kaffeemacher.de/en/blogs/coffee-knowledge/aeropress-guide",
+    "beanHint": null,
+    "fetchedAt": "2027-01-02"
+  },
+  {
+    "id": "s-broadsheet-laroca",
+    "method": "espresso",
+    "name": "La Roca Long Shot 1:3",
+    "by": "Broadsheet Coffee Roasters (Fellow)",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 3,
+    "temp": 92.5,
+    "steps": [
+      [
+        0,
+        1,
+        "Preinfuse 10s low pressure, then full"
+      ],
+      [
+        30,
+        1,
+        "Stop at 54g"
+      ]
+    ],
+    "note": "Yield 54g in 28-32s; use 45g for milk drinks. Light roast, 1-3 weeks off roast.",
+    "url": "https://fellowproducts.com/blogs/brew-talks/fellows-take-on-jorge-rojas-la-roca-by-broadsheet-coffee-roasters-brew-recipe",
+    "beanHint": "washed Colombia, light roast",
+    "fetchedAt": "2027-01-02"
+  },
+  {
+    "id": "s-onyx-hayissa",
+    "method": "espresso",
+    "name": "Natural Ethiopia 1:2",
+    "by": "Onyx (Fellow)",
+    "src": "scrubbed",
+    "dose": 18,
+    "ratio": 2.05,
+    "temp": 93,
+    "steps": [
+      [
+        0,
+        1,
+        "Start shot (9 bar)"
+      ],
+      [
+        31,
+        1,
+        "Stop at 36-38g"
+      ]
+    ],
+    "note": "Fine grind; 30-31s. Source gives no temperature.",
+    "url": "https://fellowproducts.com/blogs/brew-talks/fellows-take-on-ethiopia-hayissa-olocho-natural-from-onyx-espresso-brew-guide",
+    "beanHint": "natural Ethiopia",
+    "fetchedAt": "2027-01-02"
+  },
+  {
     "id": "s-stonecreek-v60",
     "method": "v60",
     "name": "Stone Creek V60",
